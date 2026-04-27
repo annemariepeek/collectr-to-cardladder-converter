@@ -1,0 +1,4322 @@
+{
+  "base1-21": {
+    "card_id": "base1-21",
+    "image": "https://images.pokemontcg.io/base1/21_hires.png",
+    "name": "Electrode"
+  },
+  "base1-24": {
+    "card_id": "base1-24",
+    "image": "https://images.pokemontcg.io/base1/24_hires.png",
+    "name": "Charmeleon"
+  },
+  "base1-26": {
+    "card_id": "base1-26",
+    "image": "https://images.pokemontcg.io/base1/26_hires.png",
+    "name": "Dratini"
+  },
+  "base1-29": {
+    "card_id": "base1-29",
+    "image": "https://images.pokemontcg.io/base1/29_hires.png",
+    "name": "Haunter"
+  },
+  "base1-38": {
+    "card_id": "base1-38",
+    "image": "https://images.pokemontcg.io/base1/38_hires.png",
+    "name": "Poliwhirl"
+  },
+  "base1-44": {
+    "card_id": "base1-44",
+    "image": "https://images.pokemontcg.io/base1/44_hires.png",
+    "name": "Bulbasaur"
+  },
+  "base1-46": {
+    "card_id": "base1-46",
+    "image": "https://images.pokemontcg.io/base1/46_hires.png",
+    "name": "Charmander"
+  },
+  "base1-52": {
+    "card_id": "base1-52",
+    "image": "https://images.pokemontcg.io/base1/52_hires.png",
+    "name": "Machop"
+  },
+  "base1-53": {
+    "card_id": "base1-53",
+    "image": "https://images.pokemontcg.io/base1/53_hires.png",
+    "name": "Magnemite"
+  },
+  "base1-56": {
+    "card_id": "base1-56",
+    "image": "https://images.pokemontcg.io/base1/56_hires.png",
+    "name": "Onix"
+  },
+  "base1-58": {
+    "card_id": "base1-58",
+    "image": "https://images.pokemontcg.io/base1/58_hires.png",
+    "name": "Pikachu"
+  },
+  "base1-63": {
+    "card_id": "base1-63",
+    "image": "https://images.pokemontcg.io/base1/63_hires.png",
+    "name": "Squirtle"
+  },
+  "base1-64": {
+    "card_id": "base1-64",
+    "image": "https://images.pokemontcg.io/base1/64_hires.png",
+    "name": "Starmie"
+  },
+  "base2-26": {
+    "card_id": "base2-26",
+    "image": "https://images.pokemontcg.io/base2/26_hires.png",
+    "name": "Scyther"
+  },
+  "base2-34": {
+    "card_id": "base2-34",
+    "image": "https://images.pokemontcg.io/base2/34_hires.png",
+    "name": "Dodrio"
+  },
+  "base2-41": {
+    "card_id": "base2-41",
+    "image": "https://images.pokemontcg.io/base2/41_hires.png",
+    "name": "Parasect"
+  },
+  "base2-49": {
+    "card_id": "base2-49",
+    "image": "https://images.pokemontcg.io/base2/49_hires.png",
+    "name": "Bellsprout"
+  },
+  "base2-52": {
+    "card_id": "base2-52",
+    "image": "https://images.pokemontcg.io/base2/52_hires.png",
+    "name": "Exeggcute"
+  },
+  "base2-53": {
+    "card_id": "base2-53",
+    "image": "https://images.pokemontcg.io/base2/53_hires.png",
+    "name": "Goldeen"
+  },
+  "base2-55": {
+    "card_id": "base2-55",
+    "image": "https://images.pokemontcg.io/base2/55_hires.png",
+    "name": "Mankey"
+  },
+  "base2-57": {
+    "card_id": "base2-57",
+    "image": "https://images.pokemontcg.io/base2/57_hires.png",
+    "name": "Nidoran \u2640"
+  },
+  "base2-60": {
+    "card_id": "base2-60",
+    "image": "https://images.pokemontcg.io/base2/60_hires.png",
+    "name": "Pikachu"
+  },
+  "base2-62": {
+    "card_id": "base2-62",
+    "image": "https://images.pokemontcg.io/base2/62_hires.png",
+    "name": "Spearow"
+  },
+  "base2-64": {
+    "card_id": "base2-64",
+    "image": "https://images.pokemontcg.io/base2/64_hires.png",
+    "name": "Pok\u00e9 Ball"
+  },
+  "base3-17": {
+    "card_id": "base3-17",
+    "image": "https://images.pokemontcg.io/base3/17_hires.png",
+    "name": "Articuno"
+  },
+  "base3-18": {
+    "card_id": "base3-18",
+    "image": "https://images.pokemontcg.io/base3/18_hires.png",
+    "name": "Ditto"
+  },
+  "base3-2": {
+    "card_id": "base3-2",
+    "image": "https://images.pokemontcg.io/base3/2_hires.png",
+    "name": "Articuno"
+  },
+  "base3-23": {
+    "card_id": "base3-23",
+    "image": "https://images.pokemontcg.io/base3/23_hires.png",
+    "name": "Hypno"
+  },
+  "base3-25": {
+    "card_id": "base3-25",
+    "image": "https://images.pokemontcg.io/base3/25_hires.png",
+    "name": "Lapras"
+  },
+  "base3-26": {
+    "card_id": "base3-26",
+    "image": "https://images.pokemontcg.io/base3/26_hires.png",
+    "name": "Magneton"
+  },
+  "base3-27": {
+    "card_id": "base3-27",
+    "image": "https://images.pokemontcg.io/base3/27_hires.png",
+    "name": "Moltres"
+  },
+  "base3-30": {
+    "card_id": "base3-30",
+    "image": "https://images.pokemontcg.io/base3/30_hires.png",
+    "name": "Zapdos"
+  },
+  "base3-32": {
+    "card_id": "base3-32",
+    "image": "https://images.pokemontcg.io/base3/32_hires.png",
+    "name": "Cloyster"
+  },
+  "base3-34": {
+    "card_id": "base3-34",
+    "image": "https://images.pokemontcg.io/base3/34_hires.png",
+    "name": "Golbat"
+  },
+  "base3-36": {
+    "card_id": "base3-36",
+    "image": "https://images.pokemontcg.io/base3/36_hires.png",
+    "name": "Golem"
+  },
+  "base3-46": {
+    "card_id": "base3-46",
+    "image": "https://images.pokemontcg.io/base3/46_hires.png",
+    "name": "Ekans"
+  },
+  "base3-48": {
+    "card_id": "base3-48",
+    "image": "https://images.pokemontcg.io/base3/48_hires.png",
+    "name": "Grimer"
+  },
+  "base3-54": {
+    "card_id": "base3-54",
+    "image": "https://images.pokemontcg.io/base3/54_hires.png",
+    "name": "Shellder"
+  },
+  "base3-55": {
+    "card_id": "base3-55",
+    "image": "https://images.pokemontcg.io/base3/55_hires.png",
+    "name": "Slowpoke"
+  },
+  "base3-56": {
+    "card_id": "base3-56",
+    "image": "https://images.pokemontcg.io/base3/56_hires.png",
+    "name": "Tentacool"
+  },
+  "base3-57": {
+    "card_id": "base3-57",
+    "image": "https://images.pokemontcg.io/base3/57_hires.png",
+    "name": "Zubat"
+  },
+  "base3-62": {
+    "card_id": "base3-62",
+    "image": "https://images.pokemontcg.io/base3/62_hires.png",
+    "name": "Mysterious Fossil"
+  },
+  "base4-1": {
+    "card_id": "base4-1",
+    "image": "https://images.pokemontcg.io/base4/1_hires.png",
+    "name": "Alakazam"
+  },
+  "base4-13": {
+    "card_id": "base4-13",
+    "image": "https://images.pokemontcg.io/base4/13_hires.png",
+    "name": "Ninetales"
+  },
+  "base4-19": {
+    "card_id": "base4-19",
+    "image": "https://images.pokemontcg.io/base4/19_hires.png",
+    "name": "Wigglytuff"
+  },
+  "base4-26": {
+    "card_id": "base4-26",
+    "image": "https://images.pokemontcg.io/base4/26_hires.png",
+    "name": "Kangaskhan"
+  },
+  "base4-38": {
+    "card_id": "base4-38",
+    "image": "https://images.pokemontcg.io/base4/38_hires.png",
+    "name": "Dratini"
+  },
+  "base4-67": {
+    "card_id": "base4-67",
+    "image": "https://images.pokemontcg.io/base4/67_hires.png",
+    "name": "Bulbasaur"
+  },
+  "base4-69": {
+    "card_id": "base4-69",
+    "image": "https://images.pokemontcg.io/base4/69_hires.png",
+    "name": "Charmander"
+  },
+  "base4-79": {
+    "card_id": "base4-79",
+    "image": "https://images.pokemontcg.io/base4/79_hires.png",
+    "name": "Magnemite"
+  },
+  "base4-93": {
+    "card_id": "base4-93",
+    "image": "https://images.pokemontcg.io/base4/93_hires.png",
+    "name": "Squirtle"
+  },
+  "base5-18": {
+    "card_id": "base5-18",
+    "image": "https://images.pokemontcg.io/base5/18_hires.png",
+    "name": "Dark Alakazam"
+  },
+  "base5-22": {
+    "card_id": "base5-22",
+    "image": "https://images.pokemontcg.io/base5/22_hires.png",
+    "name": "Dark Dragonite"
+  },
+  "base5-23": {
+    "card_id": "base5-23",
+    "image": "https://images.pokemontcg.io/base5/23_hires.png",
+    "name": "Dark Dugtrio"
+  },
+  "base5-28": {
+    "card_id": "base5-28",
+    "image": "https://images.pokemontcg.io/base5/28_hires.png",
+    "name": "Dark Magneton"
+  },
+  "base5-29": {
+    "card_id": "base5-29",
+    "image": "https://images.pokemontcg.io/base5/29_hires.png",
+    "name": "Dark Slowbro"
+  },
+  "base5-40": {
+    "card_id": "base5-40",
+    "image": "https://images.pokemontcg.io/base5/40_hires.png",
+    "name": "Dark Machoke"
+  },
+  "base5-49": {
+    "card_id": "base5-49",
+    "image": "https://images.pokemontcg.io/base5/49_hires.png",
+    "name": "Abra"
+  },
+  "base5-55": {
+    "card_id": "base5-55",
+    "image": "https://images.pokemontcg.io/base5/55_hires.png",
+    "name": "Eevee"
+  },
+  "base5-56": {
+    "card_id": "base5-56",
+    "image": "https://images.pokemontcg.io/base5/56_hires.png",
+    "name": "Ekans"
+  },
+  "base5-58": {
+    "card_id": "base5-58",
+    "image": "https://images.pokemontcg.io/base5/58_hires.png",
+    "name": "Koffing"
+  },
+  "base5-62": {
+    "card_id": "base5-62",
+    "image": "https://images.pokemontcg.io/base5/62_hires.png",
+    "name": "Meowth"
+  },
+  "base6-45": {
+    "card_id": "base6-45",
+    "image": "https://images.pokemontcg.io/base6/45_hires.png",
+    "name": "Growlithe"
+  },
+  "base6-46": {
+    "card_id": "base6-46",
+    "image": "https://images.pokemontcg.io/base6/46_hires.png",
+    "name": "Haunter"
+  },
+  "base6-49": {
+    "card_id": "base6-49",
+    "image": "https://images.pokemontcg.io/base6/49_hires.png",
+    "name": "Kadabra"
+  },
+  "base6-56": {
+    "card_id": "base6-56",
+    "image": "https://images.pokemontcg.io/base6/56_hires.png",
+    "name": "Nidorino"
+  },
+  "base6-67": {
+    "card_id": "base6-67",
+    "image": "https://images.pokemontcg.io/base6/67_hires.png",
+    "name": "Abra"
+  },
+  "base6-93": {
+    "card_id": "base6-93",
+    "image": "https://images.pokemontcg.io/base6/93_hires.png",
+    "name": "Slowpoke"
+  },
+  "base6-95": {
+    "card_id": "base6-95",
+    "image": "https://images.pokemontcg.io/base6/95_hires.png",
+    "name": "Squirtle"
+  },
+  "basep-2": {
+    "card_id": "basep-2",
+    "image": "https://images.pokemontcg.io/basep/2_hires.png",
+    "name": "Electabuzz"
+  },
+  "basep-3": {
+    "card_id": "basep-3",
+    "image": "https://images.pokemontcg.io/basep/3_hires.png",
+    "name": "Mewtwo"
+  },
+  "basep-33": {
+    "card_id": "basep-33",
+    "image": "https://images.pokemontcg.io/basep/33_hires.png",
+    "name": "Scizor"
+  },
+  "basep-34": {
+    "card_id": "basep-34",
+    "image": "https://images.pokemontcg.io/basep/34_hires.png",
+    "name": "Entei"
+  },
+  "basep-37": {
+    "card_id": "basep-37",
+    "image": "https://images.pokemontcg.io/basep/37_hires.png",
+    "name": "Hitmontop"
+  },
+  "basep-39": {
+    "card_id": "basep-39",
+    "image": "https://images.pokemontcg.io/basep/39_hires.png",
+    "name": "Misdreavus"
+  },
+  "basep-43": {
+    "candidates_tried": [
+      "basep-43"
+    ],
+    "card_id": "basep-43",
+    "image": "https://images.pokemontcg.io/basep/43_hires.png",
+    "matched_card_id": "basep-43",
+    "name": "Machamp"
+  },
+  "bp-6": {
+    "candidates_tried": [
+      "bp-6"
+    ],
+    "card_id": "bp-6",
+    "image": "https://images.pokemontcg.io/bp/6_hires.png",
+    "matched_card_id": "bp-6",
+    "name": "Dark Ivysaur"
+  },
+  "bw11-28": {
+    "candidates_tried": [
+      "bw11-28"
+    ],
+    "card_id": "bw11-28",
+    "image": "https://images.pokemontcg.io/bw11/28_hires.png",
+    "matched_card_id": "bw11-28",
+    "name": "Reshiram"
+  },
+  "cel25-24": {
+    "candidates_tried": [
+      "cel25-24",
+      "cel25-024"
+    ],
+    "card_id": "cel25-24",
+    "image": "https://images.pokemontcg.io/cel25/24_hires.png",
+    "matched_card_id": "cel25-24",
+    "name": "Professor's Research (Professor Oak)"
+  },
+  "cel25-25": {
+    "candidates_tried": [
+      "cel25-25",
+      "cel25-025"
+    ],
+    "card_id": "cel25-25",
+    "image": "https://images.pokemontcg.io/cel25/25_hires.png",
+    "matched_card_id": "cel25-25",
+    "name": "Mew"
+  },
+  "cel25-5": {
+    "candidates_tried": [
+      "cel25-5",
+      "cel25-005"
+    ],
+    "card_id": "cel25-5",
+    "image": "https://images.pokemontcg.io/cel25/5_hires.png",
+    "matched_card_id": "cel25-5",
+    "name": "Pikachu"
+  },
+  "cel25-9": {
+    "candidates_tried": [
+      "cel25-9",
+      "cel25-009"
+    ],
+    "card_id": "cel25-9",
+    "image": "https://images.pokemontcg.io/cel25/9_hires.png",
+    "matched_card_id": "cel25-9",
+    "name": "Surfing Pikachu VMAX"
+  },
+  "cel25c-113": {
+    "candidates_tried": [
+      "cel25c-113"
+    ],
+    "card_id": "cel25c-113_A",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/113_A_hires.png",
+    "matched_card_id": "cel25c-113_A",
+    "name": "Reshiram",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-113_A": {
+    "candidates_tried": [
+      "cel25c-113_A"
+    ],
+    "card_id": "cel25c-113_A",
+    "image": "https://images.pokemontcg.io/cel25c/113_A_hires.png",
+    "matched_card_id": "cel25c-113_A",
+    "name": "Reshiram"
+  },
+  "cel25c-145": {
+    "candidates_tried": [
+      "cel25c-145"
+    ],
+    "card_id": "cel25c-145_A",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/145_A_hires.png",
+    "matched_card_id": "cel25c-145_A",
+    "name": "Garchomp C LV.X",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-145_A": {
+    "candidates_tried": [
+      "cel25c-145_A"
+    ],
+    "card_id": "cel25c-145_A",
+    "image": "https://images.pokemontcg.io/cel25c/145_A_hires.png",
+    "matched_card_id": "cel25c-145_A",
+    "name": "Garchomp C LV.X"
+  },
+  "cel25c-15": {
+    "candidates_tried": [
+      "cel25c-15"
+    ],
+    "card_id": "cel25c-15_A1",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/15_A_hires.png",
+    "matched_card_id": "cel25c-15_A1",
+    "name": "Venusaur",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-15_A": {
+    "candidates_tried": [
+      "cel25c-15_A",
+      "cel25c-15"
+    ],
+    "card_id": "cel25c-15_A1",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/15_A_hires.png",
+    "matched_card_id": "cel25c-15_A1",
+    "name": "Venusaur",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-17": {
+    "candidates_tried": [
+      "cel25c-17"
+    ],
+    "card_id": "cel25c-17_A",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/17_A_hires.png",
+    "matched_card_id": "cel25c-17_A",
+    "name": "Umbreon \u2605",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-17_A": {
+    "candidates_tried": [
+      "cel25c-17_A"
+    ],
+    "card_id": "cel25c-17_A",
+    "image": "https://images.pokemontcg.io/cel25c/17_A_hires.png",
+    "matched_card_id": "cel25c-17_A",
+    "name": "Umbreon \u2605"
+  },
+  "cel25c-2": {
+    "candidates_tried": [
+      "cel25c-2"
+    ],
+    "card_id": "cel25c-2_A",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/2_A_hires.png",
+    "matched_card_id": "cel25c-2_A",
+    "name": "Blastoise",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-2_A": {
+    "candidates_tried": [
+      "cel25c-2_A"
+    ],
+    "card_id": "cel25c-2_A",
+    "image": "https://images.pokemontcg.io/cel25c/2_A_hires.png",
+    "matched_card_id": "cel25c-2_A",
+    "name": "Blastoise"
+  },
+  "cel25c-54": {
+    "candidates_tried": [
+      "cel25c-54"
+    ],
+    "card_id": "cel25c-54_A",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/54_A_hires.png",
+    "matched_card_id": "cel25c-54_A",
+    "name": "Mewtwo-EX",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-54_A": {
+    "candidates_tried": [
+      "cel25c-54_A"
+    ],
+    "card_id": "cel25c-54_A",
+    "image": "https://images.pokemontcg.io/cel25c/54_A_hires.png",
+    "matched_card_id": "cel25c-54_A",
+    "name": "Mewtwo-EX"
+  },
+  "cel25c-8": {
+    "candidates_tried": [
+      "cel25c-8"
+    ],
+    "card_id": "cel25c-8_A",
+    "error": "",
+    "image": "https://images.pokemontcg.io/cel25c/8_A_hires.png",
+    "matched_card_id": "cel25c-8_A",
+    "name": "Dark Gyarados",
+    "source": "pokemontcgsdk"
+  },
+  "cel25c-8_A": {
+    "candidates_tried": [
+      "cel25c-8_A"
+    ],
+    "card_id": "cel25c-8_A",
+    "image": "https://images.pokemontcg.io/cel25c/8_A_hires.png",
+    "matched_card_id": "cel25c-8_A",
+    "name": "Dark Gyarados"
+  },
+  "det1-1": {
+    "candidates_tried": [
+      "det1-1"
+    ],
+    "card_id": "det1-1",
+    "image": "https://images.pokemontcg.io/det1/1_hires.png",
+    "matched_card_id": "det1-1",
+    "name": "Bulbasaur"
+  },
+  "det1-10": {
+    "candidates_tried": [
+      "det1-10",
+      "det1-010"
+    ],
+    "card_id": "det1-10",
+    "image": "https://images.pokemontcg.io/det1/10_hires.png",
+    "matched_card_id": "det1-10",
+    "name": "Detective Pikachu"
+  },
+  "det1-11": {
+    "candidates_tried": [
+      "det1-11"
+    ],
+    "card_id": "det1-11",
+    "image": "https://images.pokemontcg.io/det1/11_hires.png",
+    "matched_card_id": "det1-11",
+    "name": "Mr. Mime"
+  },
+  "det1-13": {
+    "candidates_tried": [
+      "det1-13"
+    ],
+    "card_id": "det1-13",
+    "image": "https://images.pokemontcg.io/det1/13_hires.png",
+    "matched_card_id": "det1-13",
+    "name": "Machamp"
+  },
+  "det1-14": {
+    "candidates_tried": [
+      "det1-14"
+    ],
+    "card_id": "det1-14",
+    "image": "https://images.pokemontcg.io/det1/14_hires.png",
+    "matched_card_id": "det1-14",
+    "name": "Jigglypuff"
+  },
+  "det1-15": {
+    "candidates_tried": [
+      "det1-15"
+    ],
+    "card_id": "det1-15",
+    "image": "https://images.pokemontcg.io/det1/15_hires.png",
+    "matched_card_id": "det1-15",
+    "name": "Snubbull"
+  },
+  "det1-16": {
+    "candidates_tried": [
+      "det1-16"
+    ],
+    "card_id": "det1-16",
+    "image": "https://images.pokemontcg.io/det1/16_hires.png",
+    "matched_card_id": "det1-16",
+    "name": "Lickitung"
+  },
+  "det1-18": {
+    "candidates_tried": [
+      "det1-18"
+    ],
+    "card_id": "det1-18",
+    "image": "https://images.pokemontcg.io/det1/18_hires.png",
+    "matched_card_id": "det1-18",
+    "name": "Slaking"
+  },
+  "det1-2": {
+    "candidates_tried": [
+      "det1-2"
+    ],
+    "card_id": "det1-2",
+    "image": "https://images.pokemontcg.io/det1/2_hires.png",
+    "matched_card_id": "det1-2",
+    "name": "Ludicolo"
+  },
+  "det1-4": {
+    "candidates_tried": [
+      "det1-4"
+    ],
+    "card_id": "det1-4",
+    "image": "https://images.pokemontcg.io/det1/4_hires.png",
+    "matched_card_id": "det1-4",
+    "name": "Charmander"
+  },
+  "det1-5": {
+    "candidates_tried": [
+      "det1-5"
+    ],
+    "card_id": "det1-5",
+    "image": "https://images.pokemontcg.io/det1/5_hires.png",
+    "matched_card_id": "det1-5",
+    "name": "Charizard"
+  },
+  "det1-7": {
+    "candidates_tried": [
+      "det1-7"
+    ],
+    "card_id": "det1-7",
+    "image": "https://images.pokemontcg.io/det1/7_hires.png",
+    "matched_card_id": "det1-7",
+    "name": "Psyduck"
+  },
+  "det1-8": {
+    "candidates_tried": [
+      "det1-8"
+    ],
+    "card_id": "det1-8",
+    "image": "https://images.pokemontcg.io/det1/8_hires.png",
+    "matched_card_id": "det1-8",
+    "name": "Magikarp"
+  },
+  "ecard1-102": {
+    "candidates_tried": [
+      "ecard1-102"
+    ],
+    "card_id": "ecard1-102",
+    "image": "https://images.pokemontcg.io/ecard1/102_hires.png",
+    "matched_card_id": "ecard1-102",
+    "name": "Corsola"
+  },
+  "ecard1-109": {
+    "candidates_tried": [
+      "ecard1-109"
+    ],
+    "card_id": "ecard1-109",
+    "image": "https://images.pokemontcg.io/ecard1/109_hires.png",
+    "matched_card_id": "ecard1-109",
+    "name": "Gastly"
+  },
+  "ecard1-110": {
+    "candidates_tried": [
+      "ecard1-110"
+    ],
+    "card_id": "ecard1-110",
+    "image": "https://images.pokemontcg.io/ecard1/110_hires.png",
+    "matched_card_id": "ecard1-110",
+    "name": "Geodude"
+  },
+  "ecard1-116": {
+    "candidates_tried": [
+      "ecard1-116"
+    ],
+    "card_id": "ecard1-116",
+    "image": "https://images.pokemontcg.io/ecard1/116_hires.png",
+    "matched_card_id": "ecard1-116",
+    "name": "Larvitar"
+  },
+  "ecard1-129": {
+    "candidates_tried": [
+      "ecard1-129"
+    ],
+    "card_id": "ecard1-129",
+    "image": "https://images.pokemontcg.io/ecard1/129_hires.png",
+    "matched_card_id": "ecard1-129",
+    "name": "Shellder"
+  },
+  "ecard1-150": {
+    "candidates_tried": [
+      "ecard1-150"
+    ],
+    "card_id": "ecard1-150",
+    "image": "https://images.pokemontcg.io/ecard1/150_hires.png",
+    "matched_card_id": "ecard1-150",
+    "name": "Strength Charm"
+  },
+  "ecard1-33": {
+    "candidates_tried": [
+      "ecard1-33"
+    ],
+    "card_id": "ecard1-33",
+    "image": "https://images.pokemontcg.io/ecard1/33_hires.png",
+    "matched_card_id": "ecard1-33",
+    "name": "Alakazam"
+  },
+  "ecard1-37": {
+    "candidates_tried": [
+      "ecard1-37"
+    ],
+    "card_id": "ecard1-37",
+    "image": "https://images.pokemontcg.io/ecard1/37_hires.png",
+    "matched_card_id": "ecard1-37",
+    "name": "Blastoise"
+  },
+  "ecard1-78": {
+    "candidates_tried": [
+      "ecard1-78"
+    ],
+    "card_id": "ecard1-78",
+    "image": "https://images.pokemontcg.io/ecard1/78_hires.png",
+    "matched_card_id": "ecard1-78",
+    "name": "Gloom"
+  },
+  "ecard1-90": {
+    "candidates_tried": [
+      "ecard1-90"
+    ],
+    "card_id": "ecard1-90",
+    "image": "https://images.pokemontcg.io/ecard1/90_hires.png",
+    "matched_card_id": "ecard1-90",
+    "name": "Pupitar"
+  },
+  "ecard1-93": {
+    "candidates_tried": [
+      "ecard1-93"
+    ],
+    "card_id": "ecard1-93",
+    "image": "https://images.pokemontcg.io/ecard1/93_hires.png",
+    "matched_card_id": "ecard1-93",
+    "name": "Abra"
+  },
+  "ecard1-98": {
+    "candidates_tried": [
+      "ecard1-98"
+    ],
+    "card_id": "ecard1-98",
+    "image": "https://images.pokemontcg.io/ecard1/98_hires.png",
+    "matched_card_id": "ecard1-98",
+    "name": "Charmander"
+  },
+  "ecard2-106": {
+    "candidates_tried": [
+      "ecard2-106"
+    ],
+    "card_id": "ecard2-106",
+    "image": "https://images.pokemontcg.io/ecard2/106_hires.png",
+    "matched_card_id": "ecard2-106",
+    "name": "Scyther"
+  },
+  "ecard2-124": {
+    "candidates_tried": [
+      "ecard2-124"
+    ],
+    "card_id": "ecard2-124",
+    "image": "https://images.pokemontcg.io/ecard2/124_hires.png",
+    "matched_card_id": "ecard2-124",
+    "name": "Grass Cube 01"
+  },
+  "ecard2-131": {
+    "candidates_tried": [
+      "ecard2-131"
+    ],
+    "card_id": "ecard2-131",
+    "image": "https://images.pokemontcg.io/ecard2/131_hires.png",
+    "matched_card_id": "ecard2-131",
+    "name": "Pok\u00e9mon Park"
+  },
+  "ecard2-91": {
+    "candidates_tried": [
+      "ecard2-91"
+    ],
+    "card_id": "ecard2-91",
+    "image": "https://images.pokemontcg.io/ecard2/91_hires.png",
+    "matched_card_id": "ecard2-91",
+    "name": "Magnemite"
+  },
+  "ecard3-112": {
+    "candidates_tried": [
+      "ecard3-112"
+    ],
+    "card_id": "ecard3-112",
+    "image": "https://images.pokemontcg.io/ecard3/112_hires.png",
+    "matched_card_id": "ecard3-112",
+    "name": "Venonat"
+  },
+  "ecard3-135": {
+    "candidates_tried": [
+      "ecard3-135"
+    ],
+    "card_id": "ecard3-135",
+    "image": "https://images.pokemontcg.io/ecard3/135_hires.png",
+    "matched_card_id": "ecard3-135",
+    "name": "Mystery Plate \u03b3"
+  },
+  "ecard3-56": {
+    "candidates_tried": [
+      "ecard3-56"
+    ],
+    "card_id": "ecard3-56",
+    "image": "https://images.pokemontcg.io/ecard3/56_hires.png",
+    "matched_card_id": "ecard3-56",
+    "name": "Forretress"
+  },
+  "ecard3-71": {
+    "candidates_tried": [
+      "ecard3-71"
+    ],
+    "card_id": "ecard3-71",
+    "image": "https://images.pokemontcg.io/ecard3/71_hires.png",
+    "matched_card_id": "ecard3-71",
+    "name": "Lapras"
+  },
+  "ecard3-98": {
+    "candidates_tried": [
+      "ecard3-98"
+    ],
+    "card_id": "ecard3-98",
+    "image": "https://images.pokemontcg.io/ecard3/98_hires.png",
+    "matched_card_id": "ecard3-98",
+    "name": "Slugma"
+  },
+  "ex2-20": {
+    "candidates_tried": [
+      "ex2-20"
+    ],
+    "card_id": "ex2-20",
+    "image": "https://images.pokemontcg.io/ex2/20_hires.png",
+    "matched_card_id": "ex2-20",
+    "name": "Pichu"
+  },
+  "ex2-33": {
+    "candidates_tried": [
+      "ex2-33"
+    ],
+    "card_id": "ex2-33",
+    "image": "https://images.pokemontcg.io/ex2/33_hires.png",
+    "matched_card_id": "ex2-33",
+    "name": "Breloom"
+  },
+  "ex2-37": {
+    "candidates_tried": [
+      "ex2-37"
+    ],
+    "card_id": "ex2-37",
+    "image": "https://images.pokemontcg.io/ex2/37_hires.png",
+    "matched_card_id": "ex2-37",
+    "name": "Fearow"
+  },
+  "ex2-58": {
+    "candidates_tried": [
+      "ex2-58"
+    ],
+    "card_id": "ex2-58",
+    "image": "https://images.pokemontcg.io/ex2/58_hires.png",
+    "matched_card_id": "ex2-58",
+    "name": "Cacnea"
+  },
+  "g1-rc28": {
+    "candidates_tried": [
+      "g1-rc28"
+    ],
+    "card_id": "g1-rc28",
+    "error": "",
+    "image": "https://images.pokemontcg.io/g1/rc28_hires.png",
+    "matched_card_id": "g1-rc28",
+    "name": "Flareon EX (Full Art)",
+    "source": "manual_override"
+  },
+  "g1rc-RC28": {
+    "candidates_tried": [
+      "g1rc-RC28"
+    ],
+    "card_id": "g1rc-RC28",
+    "error": "RuntimeError('set.id:g1rc number:RC28: no results | set.id:g1rc name:\"Flareon EX (Full Art)\": no results | name:\"Flareon EX (Full Art)\": no results')",
+    "image": "",
+    "matched_card_id": "",
+    "name": "",
+    "source": "pokemontcgsdk"
+  },
+  "g1rc-rc28": {
+    "candidates_tried": [
+      "g1rc-rc28",
+      "g1rc-RC28"
+    ],
+    "card_id": "g1rc-rc28",
+    "error": "RuntimeError('set.id:g1rc number:RC28: no results | set.id:g1rc name:\"Flareon EX (Full Art)\": no results | name:\"Flareon EX (Full Art)\": no results')",
+    "image": "",
+    "matched_card_id": "",
+    "name": "",
+    "source": "pokemontcgsdk"
+  },
+  "gym1-58": {
+    "candidates_tried": [
+      "gym1-58"
+    ],
+    "card_id": "gym1-58",
+    "image": "https://images.pokemontcg.io/gym1/58_hires.png",
+    "matched_card_id": "gym1-58",
+    "name": "Sabrina's Haunter"
+  },
+  "gym1-61": {
+    "candidates_tried": [
+      "gym1-61"
+    ],
+    "card_id": "gym1-61",
+    "image": "https://images.pokemontcg.io/gym1/61_hires.png",
+    "matched_card_id": "gym1-61",
+    "name": "Blaine's Charmander"
+  },
+  "gym1-65": {
+    "candidates_tried": [
+      "gym1-65"
+    ],
+    "card_id": "gym1-65",
+    "image": "https://images.pokemontcg.io/gym1/65_hires.png",
+    "matched_card_id": "gym1-65",
+    "name": "Blaine's Vulpix"
+  },
+  "gym1-92": {
+    "candidates_tried": [
+      "gym1-92"
+    ],
+    "card_id": "gym1-92",
+    "image": "https://images.pokemontcg.io/gym1/92_hires.png",
+    "matched_card_id": "gym1-92",
+    "name": "Sabrina's Drowzee"
+  },
+  "gym2-104": {
+    "candidates_tried": [
+      "gym2-104"
+    ],
+    "card_id": "gym2-104",
+    "image": "https://images.pokemontcg.io/gym2/104_hires.png",
+    "matched_card_id": "gym2-104",
+    "name": "Giovanni"
+  },
+  "gym2-118": {
+    "candidates_tried": [
+      "gym2-118"
+    ],
+    "card_id": "gym2-118",
+    "image": "https://images.pokemontcg.io/gym2/118_hires.png",
+    "matched_card_id": "gym2-118",
+    "name": "Misty's Tears"
+  },
+  "gym2-123": {
+    "candidates_tried": [
+      "gym2-123"
+    ],
+    "card_id": "gym2-123",
+    "image": "https://images.pokemontcg.io/gym2/123_hires.png",
+    "matched_card_id": "gym2-123",
+    "name": "Viridian City Gym"
+  },
+  "gym2-31": {
+    "candidates_tried": [
+      "gym2-31"
+    ],
+    "card_id": "gym2-31",
+    "image": "https://images.pokemontcg.io/gym2/31_hires.png",
+    "matched_card_id": "gym2-31",
+    "name": "Blaine's Charmeleon"
+  },
+  "gym2-36": {
+    "candidates_tried": [
+      "gym2-36"
+    ],
+    "card_id": "gym2-36",
+    "image": "https://images.pokemontcg.io/gym2/36_hires.png",
+    "matched_card_id": "gym2-36",
+    "name": "Brock's Sandslash"
+  },
+  "gym2-37": {
+    "candidates_tried": [
+      "gym2-37"
+    ],
+    "card_id": "gym2-37",
+    "image": "https://images.pokemontcg.io/gym2/37_hires.png",
+    "matched_card_id": "gym2-37",
+    "name": "Brock's Vulpix"
+  },
+  "gym2-40": {
+    "candidates_tried": [
+      "gym2-40"
+    ],
+    "card_id": "gym2-40",
+    "image": "https://images.pokemontcg.io/gym2/40_hires.png",
+    "matched_card_id": "gym2-40",
+    "name": "Erika's Clefairy"
+  },
+  "gym2-41": {
+    "candidates_tried": [
+      "gym2-41"
+    ],
+    "card_id": "gym2-41",
+    "image": "https://images.pokemontcg.io/gym2/41_hires.png",
+    "matched_card_id": "gym2-41",
+    "name": "Erika's Ivysaur"
+  },
+  "gym2-44": {
+    "candidates_tried": [
+      "gym2-44"
+    ],
+    "card_id": "gym2-44",
+    "image": "https://images.pokemontcg.io/gym2/44_hires.png",
+    "matched_card_id": "gym2-44",
+    "name": "Giovanni's Nidorina"
+  },
+  "gym2-47": {
+    "candidates_tried": [
+      "gym2-47"
+    ],
+    "card_id": "gym2-47",
+    "image": "https://images.pokemontcg.io/gym2/47_hires.png",
+    "matched_card_id": "gym2-47",
+    "name": "Koga's Kakuna"
+  },
+  "gym2-56": {
+    "candidates_tried": [
+      "gym2-56"
+    ],
+    "card_id": "gym2-56",
+    "image": "https://images.pokemontcg.io/gym2/56_hires.png",
+    "matched_card_id": "gym2-56",
+    "name": "Sabrina's Hypno"
+  },
+  "gym2-59": {
+    "candidates_tried": [
+      "gym2-59"
+    ],
+    "card_id": "gym2-59",
+    "image": "https://images.pokemontcg.io/gym2/59_hires.png",
+    "matched_card_id": "gym2-59",
+    "name": "Sabrina's Mr. Mime"
+  },
+  "gym2-60": {
+    "candidates_tried": [
+      "gym2-60"
+    ],
+    "card_id": "gym2-60",
+    "image": "https://images.pokemontcg.io/gym2/60_hires.png",
+    "matched_card_id": "gym2-60",
+    "name": "Blaine's Charmander"
+  },
+  "gym2-61": {
+    "candidates_tried": [
+      "gym2-61"
+    ],
+    "card_id": "gym2-61",
+    "image": "https://images.pokemontcg.io/gym2/61_hires.png",
+    "matched_card_id": "gym2-61",
+    "name": "Blaine's Doduo"
+  },
+  "gym2-65": {
+    "candidates_tried": [
+      "gym2-65"
+    ],
+    "card_id": "gym2-65",
+    "image": "https://images.pokemontcg.io/gym2/65_hires.png",
+    "matched_card_id": "gym2-65",
+    "name": "Blaine's Rhyhorn"
+  },
+  "gym2-69": {
+    "candidates_tried": [
+      "gym2-69"
+    ],
+    "card_id": "gym2-69",
+    "image": "https://images.pokemontcg.io/gym2/69_hires.png",
+    "matched_card_id": "gym2-69",
+    "name": "Erika's Jigglypuff"
+  },
+  "gym2-77": {
+    "candidates_tried": [
+      "gym2-77"
+    ],
+    "card_id": "gym2-77",
+    "image": "https://images.pokemontcg.io/gym2/77_hires.png",
+    "matched_card_id": "gym2-77",
+    "name": "Koga's Ekans"
+  },
+  "gym2-78": {
+    "candidates_tried": [
+      "gym2-78"
+    ],
+    "card_id": "gym2-78",
+    "image": "https://images.pokemontcg.io/gym2/78_hires.png",
+    "matched_card_id": "gym2-78",
+    "name": "Koga's Grimer"
+  },
+  "gym2-80": {
+    "candidates_tried": [
+      "gym2-80"
+    ],
+    "card_id": "gym2-80",
+    "image": "https://images.pokemontcg.io/gym2/80_hires.png",
+    "matched_card_id": "gym2-80",
+    "name": "Koga's Pidgey"
+  },
+  "gym2-84": {
+    "candidates_tried": [
+      "gym2-84"
+    ],
+    "card_id": "gym2-84",
+    "image": "https://images.pokemontcg.io/gym2/84_hires.png",
+    "matched_card_id": "gym2-84",
+    "name": "Lt. Surge's Pikachu"
+  },
+  "gym2-94": {
+    "candidates_tried": [
+      "gym2-94"
+    ],
+    "card_id": "gym2-94",
+    "image": "https://images.pokemontcg.io/gym2/94_hires.png",
+    "matched_card_id": "gym2-94",
+    "name": "Sabrina's Abra"
+  },
+  "gym2-95": {
+    "candidates_tried": [
+      "gym2-95"
+    ],
+    "card_id": "gym2-95",
+    "image": "https://images.pokemontcg.io/gym2/95_hires.png",
+    "matched_card_id": "gym2-95",
+    "name": "Sabrina's Drowzee"
+  },
+  "gym2-96": {
+    "candidates_tried": [
+      "gym2-96"
+    ],
+    "card_id": "gym2-96",
+    "image": "https://images.pokemontcg.io/gym2/96_hires.png",
+    "matched_card_id": "gym2-96",
+    "name": "Sabrina's Gastly"
+  },
+  "gym2-98": {
+    "candidates_tried": [
+      "gym2-98"
+    ],
+    "card_id": "gym2-98",
+    "image": "https://images.pokemontcg.io/gym2/98_hires.png",
+    "matched_card_id": "gym2-98",
+    "name": "Sabrina's Porygon"
+  },
+  "mcd21-17": {
+    "candidates_tried": [
+      "mcd21-17"
+    ],
+    "card_id": "mcd21-17",
+    "image": "https://images.pokemontcg.io/mcd21/17_hires.png",
+    "matched_card_id": "mcd21-17",
+    "name": "Squirtle"
+  },
+  "mcd21-24": {
+    "candidates_tried": [
+      "mcd21-24"
+    ],
+    "card_id": "mcd21-24",
+    "image": "https://images.pokemontcg.io/mcd21/24_hires.png",
+    "matched_card_id": "mcd21-24",
+    "name": "Sobble"
+  },
+  "mcd21-25": {
+    "candidates_tried": [
+      "mcd21-25"
+    ],
+    "card_id": "mcd21-25",
+    "image": "https://images.pokemontcg.io/mcd21/25_hires.png",
+    "matched_card_id": "mcd21-25",
+    "name": "Pikachu"
+  },
+  "me2-98": {
+    "candidates_tried": [
+      "me2-98",
+      "me2-098"
+    ],
+    "card_id": "me2-98",
+    "image": "https://images.pokemontcg.io/me2/98_hires.png",
+    "matched_card_id": "me2-98",
+    "name": "Piplup"
+  },
+  "me2pt5-125": {
+    "candidates_tried": [
+      "me2pt5-125"
+    ],
+    "card_id": "me2pt5-125",
+    "error": "",
+    "image": "https://images.pokemoncard.io/images/me2pt5/me2pt5-125_hiresopt.jpg",
+    "matched_card_id": "me2pt5-125",
+    "name": "Mega Gengar ex",
+    "source": "manual_override"
+  },
+  "me2pt5-269": {
+    "candidates_tried": [
+      "me2pt5-269"
+    ],
+    "card_id": "me2pt5-269",
+    "error": "",
+    "image": "https://images.pokemoncard.io/images/me2pt5/me2pt5-269_hiresopt.jpg",
+    "matched_card_id": "me2pt5-269",
+    "name": "Mega Gengar ex",
+    "source": "manual_override"
+  },
+  "me3-120": {
+    "candidates_tried": [
+      "me3-120"
+    ],
+    "card_id": "me3-120",
+    "error": "",
+    "image": "https://pkmncards.com/wp-content/uploads/me3_en_120_std.jpg",
+    "matched_card_id": "me3-120",
+    "name": "Mega Zygarde ex",
+    "source": "manual_override"
+  },
+  "me3-50": {
+    "candidates_tried": [
+      "me3-50"
+    ],
+    "card_id": "me3-50",
+    "error": "",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/6supdeabhzlcyrud/240.jpg",
+    "matched_card_id": "me3-50",
+    "name": "Gengar",
+    "source": "manual_override"
+  },
+  "me3-93": {
+    "candidates_tried": [
+      "me3-93"
+    ],
+    "card_id": "me3-93",
+    "error": "",
+    "image": "https://images.pokemoncard.io/images/me3/me3-93_hiresopt.jpg",
+    "matched_card_id": "me3-93",
+    "name": "Dedenne",
+    "source": "manual_override"
+  },
+  "mep-23": {
+    "candidates_tried": [
+      "mep-23"
+    ],
+    "card_id": "mep-23",
+    "error": "",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/659612_in_1000x1000.jpg",
+    "matched_card_id": "mep-23",
+    "name": "Mega Charizard X ex",
+    "source": "manual_override"
+  },
+  "mep-27": {
+    "candidates_tried": [
+      "mep-27"
+    ],
+    "card_id": "mep-27",
+    "error": "",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/659232_in_1000x1000.jpg",
+    "matched_card_id": "mep-27",
+    "name": "Haunter",
+    "source": "manual_override"
+  },
+  "mtg:Commander: FINAL FANTASY|202|Cloud, Ex-SOLDIER (Borderless)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fic/202 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Cloud, Ex-SOLDIER\" set:fic', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Cloud, Ex-SOLDIER\"', 'unique': 'prints'}"
+    ],
+    "card_id": "15ce92a3-0d51-4c8e-bbce-d225021b4c35",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/1/5/15ce92a3-0d51-4c8e-bbce-d225021b4c35.jpg?1748704934",
+    "matched_card_id": "15ce92a3-0d51-4c8e-bbce-d225021b4c35",
+    "name": "Cloud, Ex-SOLDIER",
+    "source": "scryfall"
+  },
+  "mtg:Commander: FINAL FANTASY|213|Tidus, Yuna's Guardian (Borderless) (Surge Foil)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fic/213 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Tidus, Yuna\\'s Guardian\" set:fic', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Tidus, Yuna\\'s Guardian\"', 'unique': 'prints'}"
+    ],
+    "card_id": "5c40cf0f-2eee-4c56-8c5d-fd70e11dc3cc",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/5/c/5c40cf0f-2eee-4c56-8c5d-fd70e11dc3cc.jpg?1748704970",
+    "matched_card_id": "5c40cf0f-2eee-4c56-8c5d-fd70e11dc3cc",
+    "name": "Tidus, Yuna's Guardian",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY: Through the Ages|31|Stay with Me - Rhystic Study (Showcase)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fca/31 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Stay with Me - Rhystic Study\" set:fca', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Stay with Me - Rhystic Study\"', 'unique': 'prints'}"
+    ],
+    "card_id": "cd212de7-25f6-4b3b-a35b-df7d87fe205b",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/c/d/cd212de7-25f6-4b3b-a35b-df7d87fe205b.jpg?1775114350",
+    "matched_card_id": "cd212de7-25f6-4b3b-a35b-df7d87fe205b",
+    "name": "Rhystic Study",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY: Through the Ages|49|Sephiroth, the Savior - Atraxa, Grand Unifier (Showcase)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fca/49 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Sephiroth, the Savior - Atraxa, Grand Unifier\" set:fca', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Sephiroth, the Savior - Atraxa, Grand Unifier\"', 'unique': 'prints'}"
+    ],
+    "card_id": "be326fe9-4ed8-4f64-934c-9955edea5fdb",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/b/e/be326fe9-4ed8-4f64-934c-9955edea5fdb.jpg?1759411300",
+    "matched_card_id": "be326fe9-4ed8-4f64-934c-9955edea5fdb",
+    "name": "Atraxa, Grand Unifier",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY: Through the Ages|7|Kefka's Tower - Bolas's Citadel (Showcase)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fca/7 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Kefka\\'s Tower - Bolas\\'s Citadel\" set:fca', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Kefka\\'s Tower - Bolas\\'s Citadel\"', 'unique': 'prints'}"
+    ],
+    "card_id": "24b2833e-6c08-4f33-8481-f65f2a063c60",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/2/4/24b2833e-6c08-4f33-8481-f65f2a063c60.jpg?1748703810",
+    "matched_card_id": "24b2833e-6c08-4f33-8481-f65f2a063c60",
+    "name": "Bolas's Citadel",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY: Through the Ages|8|Darkness of Eternity - Dark Ritual (Showcase)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fca/8 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Darkness of Eternity - Dark Ritual\" set:fca', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Darkness of Eternity - Dark Ritual\"', 'unique': 'prints'}"
+    ],
+    "card_id": "7cc0cfe1-7f13-4b1b-9a37-33ef457d3c62",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/7/c/7cc0cfe1-7f13-4b1b-9a37-33ef457d3c62.jpg?1748703813",
+    "matched_card_id": "7cc0cfe1-7f13-4b1b-9a37-33ef457d3c62",
+    "name": "Dark Ritual",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY|317|Sephiroth, Fabled SOLDIER (Borderless) (0317)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fin/317 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Sephiroth, Fabled SOLDIER\" set:fin', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Sephiroth, Fabled SOLDIER\"', 'unique': 'prints'}"
+    ],
+    "card_id": "83c82209-47d5-4c4c-b8ec-96ab907e15d3",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/8/3/83c82209-47d5-4c4c-b8ec-96ab907e15d3.jpg?1748707839",
+    "matched_card_id": "83c82209-47d5-4c4c-b8ec-96ab907e15d3",
+    "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY|351|Buster Sword (Borderless)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fin/351 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Buster Sword\" set:fin', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Buster Sword\"', 'unique': 'prints'}"
+    ],
+    "card_id": "f57d0446-1eae-4b88-b65c-92a14a3f9cef",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/f/5/f57d0446-1eae-4b88-b65c-92a14a3f9cef.jpg?1748707111",
+    "matched_card_id": "f57d0446-1eae-4b88-b65c-92a14a3f9cef",
+    "name": "Buster Sword",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY|375|Cloud, Midgar Mercenary (Borderless)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fin/375 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Cloud, Midgar Mercenary\" set:fin', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Cloud, Midgar Mercenary\"', 'unique': 'prints'}"
+    ],
+    "card_id": "5d8690ec-fded-4801-8eaf-5e5fe3d444ec",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/5/d/5d8690ec-fded-4801-8eaf-5e5fe3d444ec.jpg?1748707214",
+    "matched_card_id": "5d8690ec-fded-4801-8eaf-5e5fe3d444ec",
+    "name": "Cloud, Midgar Mercenary",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY|406|Traveling Chocobo (Borderless)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fin/406 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Traveling Chocobo\" set:fin', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Traveling Chocobo\"', 'unique': 'prints'}"
+    ],
+    "card_id": "28ce1dbc-508c-4d09-8e44-37bf5ebfdc8f",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/2/8/28ce1dbc-508c-4d09-8e44-37bf5ebfdc8f.jpg?1748707370",
+    "matched_card_id": "28ce1dbc-508c-4d09-8e44-37bf5ebfdc8f",
+    "name": "Traveling Chocobo",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY|527|Sephiroth, Fabled SOLDIER (Borderless) (Surge Foil) (0527)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fin/527 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Sephiroth, Fabled SOLDIER\" set:fin', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Sephiroth, Fabled SOLDIER\"', 'unique': 'prints'}"
+    ],
+    "card_id": "db95465a-2a58-44d7-9439-edd18c9505f0",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/d/b/db95465a-2a58-44d7-9439-edd18c9505f0.jpg?1748707907",
+    "matched_card_id": "db95465a-2a58-44d7-9439-edd18c9505f0",
+    "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "source": "scryfall"
+  },
+  "mtg:Universes Beyond: FINAL FANTASY|544|Kuja, Genome Sorcerer (Borderless) (Surge Foil)": {
+    "candidates_tried": [
+      "named-set-number https://api.scryfall.com/cards/fin/544 {}",
+      "search-name-set https://api.scryfall.com/cards/search {'q': '!\"Kuja, Genome Sorcerer\" set:fin', 'unique': 'prints'}",
+      "search-name https://api.scryfall.com/cards/search {'q': '!\"Kuja, Genome Sorcerer\"', 'unique': 'prints'}"
+    ],
+    "card_id": "d673228a-eec8-4f6e-82fd-10db909ccee2",
+    "error": "",
+    "image": "https://cards.scryfall.io/large/front/d/6/d673228a-eec8-4f6e-82fd-10db909ccee2.jpg?1763805291",
+    "matched_card_id": "d673228a-eec8-4f6e-82fd-10db909ccee2",
+    "name": "Kuja, Genome Sorcerer // Trance Kuja, Fate Defied",
+    "source": "scryfall"
+  },
+  "neo1-27": {
+    "candidates_tried": [
+      "neo1-27"
+    ],
+    "card_id": "neo1-27",
+    "image": "https://images.pokemontcg.io/neo1/27_hires.png",
+    "matched_card_id": "neo1-27",
+    "name": "Ariados"
+  },
+  "neo1-30": {
+    "candidates_tried": [
+      "neo1-30"
+    ],
+    "card_id": "neo1-30",
+    "image": "https://images.pokemontcg.io/neo1/30_hires.png",
+    "matched_card_id": "neo1-30",
+    "name": "Clefairy"
+  },
+  "neo1-35": {
+    "candidates_tried": [
+      "neo1-35"
+    ],
+    "card_id": "neo1-35",
+    "image": "https://images.pokemontcg.io/neo1/35_hires.png",
+    "matched_card_id": "neo1-35",
+    "name": "Furret"
+  },
+  "neo1-36": {
+    "candidates_tried": [
+      "neo1-36"
+    ],
+    "card_id": "neo1-36",
+    "image": "https://images.pokemontcg.io/neo1/36_hires.png",
+    "matched_card_id": "neo1-36",
+    "name": "Gloom"
+  },
+  "neo1-40": {
+    "candidates_tried": [
+      "neo1-40"
+    ],
+    "card_id": "neo1-40",
+    "image": "https://images.pokemontcg.io/neo1/40_hires.png",
+    "matched_card_id": "neo1-40",
+    "name": "Magmar"
+  },
+  "neo1-43": {
+    "candidates_tried": [
+      "neo1-43"
+    ],
+    "card_id": "neo1-43",
+    "image": "https://images.pokemontcg.io/neo1/43_hires.png",
+    "matched_card_id": "neo1-43",
+    "name": "Phanpy"
+  },
+  "neo1-47": {
+    "candidates_tried": [
+      "neo1-47"
+    ],
+    "card_id": "neo1-47",
+    "image": "https://images.pokemontcg.io/neo1/47_hires.png",
+    "matched_card_id": "neo1-47",
+    "name": "Quilava"
+  },
+  "neo1-49": {
+    "candidates_tried": [
+      "neo1-49"
+    ],
+    "card_id": "neo1-49",
+    "image": "https://images.pokemontcg.io/neo1/49_hires.png",
+    "matched_card_id": "neo1-49",
+    "name": "Skiploom"
+  },
+  "neo1-53": {
+    "candidates_tried": [
+      "neo1-53"
+    ],
+    "card_id": "neo1-53",
+    "image": "https://images.pokemontcg.io/neo1/53_hires.png",
+    "matched_card_id": "neo1-53",
+    "name": "Chikorita"
+  },
+  "neo1-56": {
+    "candidates_tried": [
+      "neo1-56"
+    ],
+    "card_id": "neo1-56",
+    "image": "https://images.pokemontcg.io/neo1/56_hires.png",
+    "matched_card_id": "neo1-56",
+    "name": "Cyndaquil"
+  },
+  "neo1-57": {
+    "candidates_tried": [
+      "neo1-57"
+    ],
+    "card_id": "neo1-57",
+    "image": "https://images.pokemontcg.io/neo1/57_hires.png",
+    "matched_card_id": "neo1-57",
+    "name": "Cyndaquil"
+  },
+  "neo1-58": {
+    "candidates_tried": [
+      "neo1-58"
+    ],
+    "card_id": "neo1-58",
+    "image": "https://images.pokemontcg.io/neo1/58_hires.png",
+    "matched_card_id": "neo1-58",
+    "name": "Girafarig"
+  },
+  "neo1-60": {
+    "candidates_tried": [
+      "neo1-60"
+    ],
+    "card_id": "neo1-60",
+    "image": "https://images.pokemontcg.io/neo1/60_hires.png",
+    "matched_card_id": "neo1-60",
+    "name": "Hoothoot"
+  },
+  "neo1-62": {
+    "candidates_tried": [
+      "neo1-62"
+    ],
+    "card_id": "neo1-62",
+    "image": "https://images.pokemontcg.io/neo1/62_hires.png",
+    "matched_card_id": "neo1-62",
+    "name": "Horsea"
+  },
+  "neo1-65": {
+    "candidates_tried": [
+      "neo1-65"
+    ],
+    "card_id": "neo1-65",
+    "image": "https://images.pokemontcg.io/neo1/65_hires.png",
+    "matched_card_id": "neo1-65",
+    "name": "Mareep"
+  },
+  "neo1-66": {
+    "candidates_tried": [
+      "neo1-66"
+    ],
+    "card_id": "neo1-66",
+    "image": "https://images.pokemontcg.io/neo1/66_hires.png",
+    "matched_card_id": "neo1-66",
+    "name": "Marill"
+  },
+  "neo1-68": {
+    "candidates_tried": [
+      "neo1-68"
+    ],
+    "card_id": "neo1-68",
+    "image": "https://images.pokemontcg.io/neo1/68_hires.png",
+    "matched_card_id": "neo1-68",
+    "name": "Oddish"
+  },
+  "neo1-70": {
+    "candidates_tried": [
+      "neo1-70"
+    ],
+    "card_id": "neo1-70",
+    "image": "https://images.pokemontcg.io/neo1/70_hires.png",
+    "matched_card_id": "neo1-70",
+    "name": "Pikachu"
+  },
+  "neo1-73": {
+    "candidates_tried": [
+      "neo1-73"
+    ],
+    "card_id": "neo1-73",
+    "image": "https://images.pokemontcg.io/neo1/73_hires.png",
+    "matched_card_id": "neo1-73",
+    "name": "Slowpoke"
+  },
+  "neo1-74": {
+    "candidates_tried": [
+      "neo1-74"
+    ],
+    "card_id": "neo1-74",
+    "image": "https://images.pokemontcg.io/neo1/74_hires.png",
+    "matched_card_id": "neo1-74",
+    "name": "Snubbull"
+  },
+  "neo1-76": {
+    "candidates_tried": [
+      "neo1-76"
+    ],
+    "card_id": "neo1-76",
+    "image": "https://images.pokemontcg.io/neo1/76_hires.png",
+    "matched_card_id": "neo1-76",
+    "name": "Stantler"
+  },
+  "neo1-77": {
+    "candidates_tried": [
+      "neo1-77"
+    ],
+    "card_id": "neo1-77",
+    "image": "https://images.pokemontcg.io/neo1/77_hires.png",
+    "matched_card_id": "neo1-77",
+    "name": "Sudowoodo"
+  },
+  "neo1-81": {
+    "candidates_tried": [
+      "neo1-81"
+    ],
+    "card_id": "neo1-81",
+    "image": "https://images.pokemontcg.io/neo1/81_hires.png",
+    "matched_card_id": "neo1-81",
+    "name": "Totodile"
+  },
+  "neo1-82": {
+    "candidates_tried": [
+      "neo1-82"
+    ],
+    "card_id": "neo1-82",
+    "image": "https://images.pokemontcg.io/neo1/82_hires.png",
+    "matched_card_id": "neo1-82",
+    "name": "Wooper"
+  },
+  "neo1-99": {
+    "candidates_tried": [
+      "neo1-99"
+    ],
+    "card_id": "neo1-99",
+    "image": "https://images.pokemontcg.io/neo1/99_hires.png",
+    "matched_card_id": "neo1-99",
+    "name": "Berry"
+  },
+  "neo2-26": {
+    "candidates_tried": [
+      "neo2-26"
+    ],
+    "card_id": "neo2-26",
+    "error": "",
+    "image": "https://images.pokemontcg.io/neo2/26_hires.png",
+    "matched_card_id": "neo2-26",
+    "name": "Magnemite"
+  },
+  "neo2-31": {
+    "candidates_tried": [
+      "neo2-31"
+    ],
+    "card_id": "neo2-31",
+    "image": "https://images.pokemontcg.io/neo2/31_hires.png",
+    "matched_card_id": "neo2-31",
+    "name": "Tyranitar"
+  },
+  "neo2-59": {
+    "candidates_tried": [
+      "neo2-59"
+    ],
+    "card_id": "neo2-59",
+    "image": "https://images.pokemontcg.io/neo2/59_hires.png",
+    "matched_card_id": "neo2-59",
+    "name": "Natu"
+  },
+  "neo2-60": {
+    "candidates_tried": [
+      "neo2-60"
+    ],
+    "card_id": "neo2-60",
+    "image": "https://images.pokemontcg.io/neo2/60_hires.png",
+    "matched_card_id": "neo2-60",
+    "name": "Omanyte"
+  },
+  "neo2-62": {
+    "candidates_tried": [
+      "neo2-62"
+    ],
+    "card_id": "neo2-62",
+    "error": "",
+    "image": "https://images.pokemontcg.io/neo2/62_hires.png",
+    "matched_card_id": "neo2-62",
+    "name": "Poliwag"
+  },
+  "neo2-65": {
+    "candidates_tried": [
+      "neo2-65"
+    ],
+    "card_id": "neo2-65",
+    "image": "https://images.pokemontcg.io/neo2/65_hires.png",
+    "matched_card_id": "neo2-65",
+    "name": "Teddiursa"
+  },
+  "neo3-15": {
+    "candidates_tried": [
+      "neo3-15"
+    ],
+    "card_id": "neo3-15",
+    "image": "https://images.pokemontcg.io/neo3/15_hires.png",
+    "matched_card_id": "neo3-15",
+    "name": "Aerodactyl"
+  },
+  "neo3-18": {
+    "candidates_tried": [
+      "neo3-18"
+    ],
+    "card_id": "neo3-18",
+    "image": "https://images.pokemontcg.io/neo3/18_hires.png",
+    "matched_card_id": "neo3-18",
+    "name": "Ho-oh"
+  },
+  "neo3-32": {
+    "candidates_tried": [
+      "neo3-32"
+    ],
+    "card_id": "neo3-32",
+    "image": "https://images.pokemontcg.io/neo3/32_hires.png",
+    "matched_card_id": "neo3-32",
+    "name": "Lanturn"
+  },
+  "neo3-35": {
+    "candidates_tried": [
+      "neo3-35"
+    ],
+    "card_id": "neo3-35",
+    "image": "https://images.pokemontcg.io/neo3/35_hires.png",
+    "matched_card_id": "neo3-35",
+    "name": "Parasect"
+  },
+  "neo3-36": {
+    "candidates_tried": [
+      "neo3-36"
+    ],
+    "card_id": "neo3-36",
+    "image": "https://images.pokemontcg.io/neo3/36_hires.png",
+    "matched_card_id": "neo3-36",
+    "name": "Piloswine"
+  },
+  "neo3-43": {
+    "candidates_tried": [
+      "neo3-43"
+    ],
+    "card_id": "neo3-43",
+    "error": "",
+    "image": "https://images.pokemontcg.io/neo3/43_hires.png",
+    "matched_card_id": "neo3-43",
+    "name": "Farfetch'd"
+  },
+  "neo3-44": {
+    "candidates_tried": [
+      "neo3-44"
+    ],
+    "card_id": "neo3-44",
+    "image": "https://images.pokemontcg.io/neo3/44_hires.png",
+    "matched_card_id": "neo3-44",
+    "name": "Geodude"
+  },
+  "neo4-33": {
+    "candidates_tried": [
+      "neo4-33"
+    ],
+    "card_id": "neo4-33",
+    "image": "https://images.pokemontcg.io/neo4/33_hires.png",
+    "matched_card_id": "neo4-33",
+    "name": "Dark Exeggutor"
+  },
+  "neo4-35": {
+    "candidates_tried": [
+      "neo4-35"
+    ],
+    "card_id": "neo4-35",
+    "error": "",
+    "image": "https://images.pokemontcg.io/neo4/35_hires.png",
+    "matched_card_id": "neo4-35",
+    "name": "Dark Forretress"
+  },
+  "neo4-36": {
+    "candidates_tried": [
+      "neo4-36"
+    ],
+    "card_id": "neo4-36",
+    "image": "https://images.pokemontcg.io/neo4/36_hires.png",
+    "matched_card_id": "neo4-36",
+    "name": "Dark Haunter"
+  },
+  "neo4-40": {
+    "candidates_tried": [
+      "neo4-40"
+    ],
+    "card_id": "neo4-40",
+    "error": "",
+    "image": "https://images.pokemontcg.io/neo4/40_hires.png",
+    "matched_card_id": "neo4-40",
+    "name": "Dark Wigglytuff"
+  },
+  "neo4-41": {
+    "candidates_tried": [
+      "neo4-41"
+    ],
+    "card_id": "neo4-41",
+    "image": "https://images.pokemontcg.io/neo4/41_hires.png",
+    "matched_card_id": "neo4-41",
+    "name": "Heracross"
+  },
+  "neo4-44": {
+    "candidates_tried": [
+      "neo4-44"
+    ],
+    "card_id": "neo4-44",
+    "image": "https://images.pokemontcg.io/neo4/44_hires.png",
+    "matched_card_id": "neo4-44",
+    "name": "Jigglypuff"
+  },
+  "neo4-68": {
+    "candidates_tried": [
+      "neo4-68"
+    ],
+    "card_id": "neo4-68",
+    "image": "https://images.pokemontcg.io/neo4/68_hires.png",
+    "matched_card_id": "neo4-68",
+    "name": "Growlithe"
+  },
+  "neo4-72": {
+    "candidates_tried": [
+      "neo4-72"
+    ],
+    "card_id": "neo4-72",
+    "image": "https://images.pokemontcg.io/neo4/72_hires.png",
+    "matched_card_id": "neo4-72",
+    "name": "Light Sunflora"
+  },
+  "neo4-77": {
+    "candidates_tried": [
+      "neo4-77"
+    ],
+    "card_id": "neo4-77",
+    "image": "https://images.pokemontcg.io/neo4/77_hires.png",
+    "matched_card_id": "neo4-77",
+    "name": "Pineco"
+  },
+  "neo4-80": {
+    "candidates_tried": [
+      "neo4-80"
+    ],
+    "card_id": "neo4-80",
+    "image": "https://images.pokemontcg.io/neo4/80_hires.png",
+    "matched_card_id": "neo4-80",
+    "name": "Remoraid"
+  },
+  "pgo-80": {
+    "candidates_tried": [
+      "pgo-80",
+      "pgo-080"
+    ],
+    "card_id": "pgo-80",
+    "image": "https://images.pokemontcg.io/pgo/80_hires.png",
+    "matched_card_id": "pgo-80",
+    "name": "Melmetal VMAX"
+  },
+  "pl3-17": {
+    "candidates_tried": [
+      "pl3-17"
+    ],
+    "card_id": "pl3-17",
+    "image": "https://images.pokemontcg.io/pl3/17_hires.png",
+    "matched_card_id": "pl3-17",
+    "name": "Butterfree FB"
+  },
+  "sm1-89": {
+    "candidates_tried": [
+      "sm1-89"
+    ],
+    "card_id": "sm1-89",
+    "image": "https://images.pokemontcg.io/sm1/89_hires.png",
+    "matched_card_id": "sm1-89",
+    "name": "Solgaleo-GX"
+  },
+  "sm10-57": {
+    "candidates_tried": [
+      "sm10-57"
+    ],
+    "card_id": "sm10-57",
+    "image": "https://images.pokemontcg.io/sm10/57_hires.png",
+    "matched_card_id": "sm10-57",
+    "name": "Dedenne-GX"
+  },
+  "sm11-125": {
+    "candidates_tried": [
+      "sm11-125"
+    ],
+    "card_id": "sm11-125",
+    "image": "https://images.pokemontcg.io/sm11/125_hires.png",
+    "matched_card_id": "sm11-125",
+    "name": "Umbreon & Darkrai-GX"
+  },
+  "sm11-132": {
+    "candidates_tried": [
+      "sm11-132"
+    ],
+    "card_id": "sm11-132",
+    "image": "https://images.pokemontcg.io/sm11/132_hires.png",
+    "matched_card_id": "sm11-132",
+    "name": "Weavile-GX"
+  },
+  "sm11-225": {
+    "candidates_tried": [
+      "sm11-225"
+    ],
+    "card_id": "sm11-225",
+    "image": "https://images.pokemontcg.io/sm11/225_hires.png",
+    "matched_card_id": "sm11-225",
+    "name": "Mega Sableye & Tyranitar-GX"
+  },
+  "sm11-247": {
+    "candidates_tried": [
+      "sm11-247"
+    ],
+    "card_id": "sm11-247",
+    "image": "https://images.pokemontcg.io/sm11/247_hires.png",
+    "matched_card_id": "sm11-247",
+    "name": "Garchomp & Giratina-GX"
+  },
+  "sm11-54": {
+    "candidates_tried": [
+      "sm11-54"
+    ],
+    "card_id": "sm11-54",
+    "image": "https://images.pokemontcg.io/sm11/54_hires.png",
+    "matched_card_id": "sm11-54",
+    "name": "Raichu & Alolan Raichu-GX"
+  },
+  "sm115-16": {
+    "candidates_tried": [
+      "sm115-16"
+    ],
+    "card_id": "sm115-16",
+    "image": "https://images.pokemontcg.io/sm115/16_hires.png",
+    "matched_card_id": "sm115-16",
+    "name": "Gyarados-GX"
+  },
+  "sm115-31": {
+    "candidates_tried": [
+      "sm115-31"
+    ],
+    "card_id": "sm115-31",
+    "image": "https://images.pokemontcg.io/sm115/31_hires.png",
+    "matched_card_id": "sm115-31",
+    "name": "Mewtwo-GX"
+  },
+  "sm115-42": {
+    "candidates_tried": [
+      "sm115-42"
+    ],
+    "card_id": "sm115-42",
+    "image": "https://images.pokemontcg.io/sm115/42_hires.png",
+    "matched_card_id": "sm115-42",
+    "name": "Wigglytuff-GX"
+  },
+  "sm115-44": {
+    "candidates_tried": [
+      "sm115-44"
+    ],
+    "card_id": "sm115-44",
+    "image": "https://images.pokemontcg.io/sm115/44_hires.png",
+    "matched_card_id": "sm115-44",
+    "name": "Moltres & Zapdos & Articuno-GX"
+  },
+  "sm115-66": {
+    "candidates_tried": [
+      "sm115-66"
+    ],
+    "card_id": "sm115-66",
+    "image": "https://images.pokemontcg.io/sm115/66_hires.png",
+    "matched_card_id": "sm115-66",
+    "name": "Moltres & Zapdos & Articuno-GX"
+  },
+  "sm115-68": {
+    "candidates_tried": [
+      "sm115-68"
+    ],
+    "card_id": "sm115-68",
+    "image": "https://images.pokemontcg.io/sm115/68_hires.png",
+    "matched_card_id": "sm115-68",
+    "name": "Jessie & James"
+  },
+  "sm115-9": {
+    "candidates_tried": [
+      "sm115-9"
+    ],
+    "card_id": "sm115-9",
+    "image": "https://images.pokemontcg.io/sm115/9_hires.png",
+    "matched_card_id": "sm115-9",
+    "name": "Charizard-GX"
+  },
+  "sm12-248": {
+    "candidates_tried": [
+      "sm12-248"
+    ],
+    "card_id": "sm12-248",
+    "image": "https://images.pokemontcg.io/sm12/248_hires.png",
+    "matched_card_id": "sm12-248",
+    "name": "Stoutland"
+  },
+  "sm12-264": {
+    "candidates_tried": [
+      "sm12-264"
+    ],
+    "card_id": "sm12-264",
+    "image": "https://images.pokemontcg.io/sm12/264_hires.png",
+    "matched_card_id": "sm12-264",
+    "name": "Great Catcher"
+  },
+  "sm12-66": {
+    "candidates_tried": [
+      "sm12-66"
+    ],
+    "card_id": "sm12-66",
+    "image": "https://images.pokemontcg.io/sm12/66_hires.png",
+    "matched_card_id": "sm12-66",
+    "name": "Pikachu"
+  },
+  "sm4-112": {
+    "candidates_tried": [
+      "sm4-112"
+    ],
+    "card_id": "sm4-112",
+    "image": "https://images.pokemontcg.io/sm4/112_hires.png",
+    "matched_card_id": "sm4-112",
+    "name": "Gyarados-GX"
+  },
+  "sm4-34": {
+    "candidates_tried": [
+      "sm4-34"
+    ],
+    "card_id": "sm4-34",
+    "image": "https://images.pokemontcg.io/sm4/34_hires.png",
+    "matched_card_id": "sm4-34",
+    "name": "Alolan Golem-GX"
+  },
+  "sm6-141": {
+    "candidates_tried": [
+      "sm6-141"
+    ],
+    "card_id": "sm6-141",
+    "image": "https://images.pokemontcg.io/sm6/141_hires.png",
+    "matched_card_id": "sm6-141",
+    "name": "Beast Ring"
+  },
+  "sm8-154": {
+    "candidates_tried": [
+      "sm8-154"
+    ],
+    "card_id": "sm8-154",
+    "image": "https://images.pokemontcg.io/sm8/154_hires.png",
+    "matched_card_id": "sm8-154",
+    "name": "Ditto \u25c7"
+  },
+  "sm9-53": {
+    "candidates_tried": [
+      "sm9-53"
+    ],
+    "card_id": "sm9-53",
+    "image": "https://images.pokemontcg.io/sm9/53_hires.png",
+    "matched_card_id": "sm9-53",
+    "name": "Gengar & Mimikyu-GX"
+  },
+  "sma-SV1": {
+    "candidates_tried": [
+      "sma-SV1"
+    ],
+    "card_id": "sma-SV1",
+    "image": "https://images.pokemontcg.io/sma/SV1_hires.png",
+    "matched_card_id": "sma-SV1",
+    "name": "Scyther"
+  },
+  "sma-SV12": {
+    "candidates_tried": [
+      "sma-SV12"
+    ],
+    "card_id": "sma-SV12",
+    "image": "https://images.pokemontcg.io/sma/SV12_hires.png",
+    "matched_card_id": "sma-SV12",
+    "name": "Frogadier"
+  },
+  "sma-SV14": {
+    "candidates_tried": [
+      "sma-SV14"
+    ],
+    "card_id": "sma-SV14",
+    "image": "https://images.pokemontcg.io/sma/SV14_hires.png",
+    "matched_card_id": "sma-SV14",
+    "name": "Xurkitree"
+  },
+  "sma-SV2": {
+    "candidates_tried": [
+      "sma-SV2"
+    ],
+    "card_id": "sma-SV2",
+    "image": "https://images.pokemontcg.io/sma/SV2_hires.png",
+    "matched_card_id": "sma-SV2",
+    "name": "Rowlet"
+  },
+  "sma-SV23": {
+    "candidates_tried": [
+      "sma-SV23"
+    ],
+    "card_id": "sma-SV23",
+    "image": "https://images.pokemontcg.io/sma/SV23_hires.png",
+    "matched_card_id": "sma-SV23",
+    "name": "Rockruff"
+  },
+  "sma-SV25": {
+    "candidates_tried": [
+      "sma-SV25"
+    ],
+    "card_id": "sma-SV25",
+    "image": "https://images.pokemontcg.io/sma/SV25_hires.png",
+    "matched_card_id": "sma-SV25",
+    "name": "Zorua"
+  },
+  "sma-SV27": {
+    "candidates_tried": [
+      "sma-SV27"
+    ],
+    "card_id": "sma-SV27",
+    "image": "https://images.pokemontcg.io/sma/SV27_hires.png",
+    "matched_card_id": "sma-SV27",
+    "name": "Magnemite"
+  },
+  "sma-SV28": {
+    "candidates_tried": [
+      "sma-SV28"
+    ],
+    "card_id": "sma-SV28",
+    "image": "https://images.pokemontcg.io/sma/SV28_hires.png",
+    "matched_card_id": "sma-SV28",
+    "name": "Magneton"
+  },
+  "sma-SV34": {
+    "candidates_tried": [
+      "sma-SV34"
+    ],
+    "card_id": "sma-SV34",
+    "image": "https://images.pokemontcg.io/sma/SV34_hires.png",
+    "matched_card_id": "sma-SV34",
+    "name": "Ralts"
+  },
+  "sma-SV41": {
+    "candidates_tried": [
+      "sma-SV41"
+    ],
+    "card_id": "sma-SV41",
+    "image": "https://images.pokemontcg.io/sma/SV41_hires.png",
+    "matched_card_id": "sma-SV41",
+    "name": "Eevee"
+  },
+  "sma-SV67": {
+    "candidates_tried": [
+      "sma-SV67"
+    ],
+    "card_id": "sma-SV67",
+    "image": "https://images.pokemontcg.io/sma/SV67_hires.png",
+    "matched_card_id": "sma-SV67",
+    "name": "Lycanroc-GX"
+  },
+  "sma-SV7": {
+    "candidates_tried": [
+      "sma-SV7"
+    ],
+    "card_id": "sma-SV7",
+    "image": "https://images.pokemontcg.io/sma/SV7_hires.png",
+    "matched_card_id": "sma-SV7",
+    "name": "Charmeleon"
+  },
+  "sma-SV73": {
+    "candidates_tried": [
+      "sma-SV73"
+    ],
+    "card_id": "sma-SV73",
+    "image": "https://images.pokemontcg.io/sma/SV73_hires.png",
+    "matched_card_id": "sma-SV73",
+    "name": "Kartana-GX"
+  },
+  "sma-SV74": {
+    "candidates_tried": [
+      "sma-SV74"
+    ],
+    "card_id": "sma-SV74",
+    "image": "https://images.pokemontcg.io/sma/SV74_hires.png",
+    "matched_card_id": "sma-SV74",
+    "name": "Stakataka-GX"
+  },
+  "smp-SM162": {
+    "candidates_tried": [
+      "smp-SM162"
+    ],
+    "card_id": "smp-SM162",
+    "image": "https://images.pokemontcg.io/smp/SM162_hires.png",
+    "matched_card_id": "smp-SM162",
+    "name": "Pikachu"
+  },
+  "smp-SM163": {
+    "candidates_tried": [
+      "smp-SM163"
+    ],
+    "card_id": "smp-SM163",
+    "image": "https://images.pokemontcg.io/smp/SM163_hires.png",
+    "matched_card_id": "smp-SM163",
+    "name": "Mimikyu"
+  },
+  "smp-SM206": {
+    "candidates_tried": [
+      "smp-SM206"
+    ],
+    "card_id": "smp-SM206",
+    "image": "https://images.pokemontcg.io/smp/SM206_hires.png",
+    "matched_card_id": "smp-SM206",
+    "name": "Pikachu"
+  },
+  "smp-SM210": {
+    "candidates_tried": [
+      "smp-SM210"
+    ],
+    "card_id": "smp-SM210",
+    "image": "https://images.pokemontcg.io/smp/SM210_hires.png",
+    "matched_card_id": "smp-SM210",
+    "name": "Moltres & Zapdos & Articuno-GX"
+  },
+  "smp-SM211": {
+    "candidates_tried": [
+      "smp-SM211"
+    ],
+    "card_id": "smp-SM211",
+    "image": "https://images.pokemontcg.io/smp/SM211_hires.png",
+    "matched_card_id": "smp-SM211",
+    "name": "Charizard-GX"
+  },
+  "sv1-225": {
+    "candidates_tried": [
+      "sv1-225"
+    ],
+    "card_id": "sv1-225",
+    "image": "https://images.pokemontcg.io/sv1/225_hires.png",
+    "matched_card_id": "sv1-225",
+    "name": "Gyarados ex"
+  },
+  "sv1-226": {
+    "candidates_tried": [
+      "sv1-226"
+    ],
+    "card_id": "sv1-226",
+    "image": "https://images.pokemontcg.io/sv1/226_hires.png",
+    "matched_card_id": "sv1-226",
+    "name": "Magnezone ex"
+  },
+  "sv10-213": {
+    "candidates_tried": [
+      "sv10-213"
+    ],
+    "card_id": "sv10-213",
+    "image": "https://images.pokemontcg.io/sv10/213_hires.png",
+    "matched_card_id": "sv10-213",
+    "name": "Team Rocket's Mewtwo ex"
+  },
+  "sv2-205": {
+    "candidates_tried": [
+      "sv2-205"
+    ],
+    "card_id": "sv2-205",
+    "error": "",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/519481_in_1000x1000.jpg",
+    "matched_card_id": "sv2-205",
+    "name": "Mew ex (151 Metal Card)",
+    "source": "manual_override"
+  },
+  "sv2-220": {
+    "candidates_tried": [
+      "sv2-220"
+    ],
+    "card_id": "sv2-220",
+    "image": "https://images.pokemontcg.io/sv2/220_hires.png",
+    "matched_card_id": "sv2-220",
+    "name": "Nacli"
+  },
+  "sv3-200": {
+    "candidates_tried": [
+      "sv3-200"
+    ],
+    "card_id": "sv3-200",
+    "image": "https://images.pokemontcg.io/sv3/200_hires.png",
+    "matched_card_id": "sv3-200",
+    "name": "Palafin"
+  },
+  "sv3-206": {
+    "candidates_tried": [
+      "sv3-206"
+    ],
+    "card_id": "sv3-206",
+    "image": "https://images.pokemontcg.io/sv3/206_hires.png",
+    "matched_card_id": "sv3-206",
+    "name": "Varoom"
+  },
+  "sv3-211": {
+    "candidates_tried": [
+      "sv3-211"
+    ],
+    "card_id": "sv3-211",
+    "image": "https://images.pokemontcg.io/sv3/211_hires.png",
+    "matched_card_id": "sv3-211",
+    "name": "Tyranitar ex"
+  },
+  "sv3-219": {
+    "candidates_tried": [
+      "sv3-219"
+    ],
+    "card_id": "sv3-219",
+    "image": "https://images.pokemontcg.io/sv3/219_hires.png",
+    "matched_card_id": "sv3-219",
+    "name": "Ortega"
+  },
+  "sv3-227": {
+    "candidates_tried": [
+      "sv3-227"
+    ],
+    "card_id": "sv3-227",
+    "image": "https://images.pokemontcg.io/sv3/227_hires.png",
+    "matched_card_id": "sv3-227",
+    "name": "Poppy"
+  },
+  "sv3pt5-150": {
+    "candidates_tried": [
+      "sv3pt5-150"
+    ],
+    "card_id": "sv3pt5-150",
+    "image": "https://images.pokemontcg.io/sv3pt5/150_hires.png",
+    "matched_card_id": "sv3pt5-150",
+    "name": "Mewtwo"
+  },
+  "sv3pt5-167": {
+    "candidates_tried": [
+      "sv3pt5-167"
+    ],
+    "card_id": "sv3pt5-167",
+    "image": "https://images.pokemontcg.io/sv3pt5/167_hires.png",
+    "matched_card_id": "sv3pt5-167",
+    "name": "Ivysaur"
+  },
+  "sv3pt5-168": {
+    "candidates_tried": [
+      "sv3pt5-168"
+    ],
+    "card_id": "sv3pt5-168",
+    "image": "https://images.pokemontcg.io/sv3pt5/168_hires.png",
+    "matched_card_id": "sv3pt5-168",
+    "name": "Charmander"
+  },
+  "sv3pt5-169": {
+    "candidates_tried": [
+      "sv3pt5-169"
+    ],
+    "card_id": "sv3pt5-169",
+    "image": "https://images.pokemontcg.io/sv3pt5/169_hires.png",
+    "matched_card_id": "sv3pt5-169",
+    "name": "Charmeleon"
+  },
+  "sv3pt5-170": {
+    "candidates_tried": [
+      "sv3pt5-170"
+    ],
+    "card_id": "sv3pt5-170",
+    "image": "https://images.pokemontcg.io/sv3pt5/170_hires.png",
+    "matched_card_id": "sv3pt5-170",
+    "name": "Squirtle"
+  },
+  "sv3pt5-171": {
+    "candidates_tried": [
+      "sv3pt5-171"
+    ],
+    "card_id": "sv3pt5-171",
+    "image": "https://images.pokemontcg.io/sv3pt5/171_hires.png",
+    "matched_card_id": "sv3pt5-171",
+    "name": "Wartortle"
+  },
+  "sv3pt5-187": {
+    "candidates_tried": [
+      "sv3pt5-187"
+    ],
+    "card_id": "sv3pt5-187",
+    "image": "https://images.pokemontcg.io/sv3pt5/187_hires.png",
+    "matched_card_id": "sv3pt5-187",
+    "name": "Wigglytuff ex"
+  },
+  "sv3pt5-193": {
+    "candidates_tried": [
+      "sv3pt5-193"
+    ],
+    "card_id": "sv3pt5-193",
+    "image": "https://images.pokemontcg.io/sv3pt5/193_hires.png",
+    "matched_card_id": "sv3pt5-193",
+    "name": "Mew ex"
+  },
+  "sv3pt5-195": {
+    "candidates_tried": [
+      "sv3pt5-195"
+    ],
+    "card_id": "sv3pt5-195",
+    "image": "https://images.pokemontcg.io/sv3pt5/195_hires.png",
+    "matched_card_id": "sv3pt5-195",
+    "name": "Daisy's Help"
+  },
+  "sv3pt5-200": {
+    "candidates_tried": [
+      "sv3pt5-200"
+    ],
+    "card_id": "sv3pt5-200",
+    "image": "https://images.pokemontcg.io/sv3pt5/200_hires.png",
+    "matched_card_id": "sv3pt5-200",
+    "name": "Blastoise ex"
+  },
+  "sv3pt5-201": {
+    "candidates_tried": [
+      "sv3pt5-201"
+    ],
+    "card_id": "sv3pt5-201",
+    "image": "https://images.pokemontcg.io/sv3pt5/201_hires.png",
+    "matched_card_id": "sv3pt5-201",
+    "name": "Alakazam ex"
+  },
+  "sv3pt5-205": {
+    "candidates_tried": [
+      "sv3pt5-205"
+    ],
+    "card_id": "sv3pt5-205",
+    "image": "https://images.pokemontcg.io/sv3pt5/205_hires.png",
+    "matched_card_id": "sv3pt5-205",
+    "name": "Mew ex"
+  },
+  "sv3pt5-3": {
+    "candidates_tried": [
+      "sv3pt5-3",
+      "sv3pt5-003"
+    ],
+    "card_id": "sv3pt5-3",
+    "image": "https://images.pokemontcg.io/sv3pt5/3_hires.png",
+    "matched_card_id": "sv3pt5-3",
+    "name": "Venusaur ex"
+  },
+  "sv3pt5-6": {
+    "candidates_tried": [
+      "sv3pt5-6",
+      "sv3pt5-006"
+    ],
+    "card_id": "sv3pt5-6",
+    "image": "https://images.pokemontcg.io/sv3pt5/6_hires.png",
+    "matched_card_id": "sv3pt5-6",
+    "name": "Charizard ex"
+  },
+  "sv3pt5-93": {
+    "candidates_tried": [
+      "sv3pt5-93",
+      "sv3pt5-093"
+    ],
+    "card_id": "sv3pt5-93",
+    "image": "https://images.pokemontcg.io/sv3pt5/93_hires.png",
+    "matched_card_id": "sv3pt5-93",
+    "name": "Haunter"
+  },
+  "sv3pt5-94": {
+    "candidates_tried": [
+      "sv3pt5-94",
+      "sv3pt5-094"
+    ],
+    "card_id": "sv3pt5-94",
+    "image": "https://images.pokemontcg.io/sv3pt5/94_hires.png",
+    "matched_card_id": "sv3pt5-94",
+    "name": "Gengar"
+  },
+  "sv4-215": {
+    "candidates_tried": [
+      "sv4-215"
+    ],
+    "card_id": "sv4-215",
+    "image": "https://images.pokemontcg.io/sv4/215_hires.png",
+    "matched_card_id": "sv4-215",
+    "name": "Cyclizar"
+  },
+  "sv4-228": {
+    "candidates_tried": [
+      "sv4-228"
+    ],
+    "card_id": "sv4-228",
+    "image": "https://images.pokemontcg.io/sv4/228_hires.png",
+    "matched_card_id": "sv4-228",
+    "name": "Sandy Shocks ex"
+  },
+  "sv4-239": {
+    "candidates_tried": [
+      "sv4-239"
+    ],
+    "card_id": "sv4-239",
+    "image": "https://images.pokemontcg.io/sv4/239_hires.png",
+    "matched_card_id": "sv4-239",
+    "name": "Professor Sada's Vitality"
+  },
+  "sv4-245": {
+    "candidates_tried": [
+      "sv4-245"
+    ],
+    "card_id": "sv4-245",
+    "image": "https://images.pokemontcg.io/sv4/245_hires.png",
+    "matched_card_id": "sv4-245",
+    "name": "Garchomp ex"
+  },
+  "sv4-265": {
+    "candidates_tried": [
+      "sv4-265"
+    ],
+    "card_id": "sv4-265",
+    "image": "https://images.pokemontcg.io/sv4/265_hires.png",
+    "matched_card_id": "sv4-265",
+    "name": "Luxurious Cape"
+  },
+  "sv5-104": {
+    "candidates_tried": [
+      "sv5-104"
+    ],
+    "card_id": "sv5-104",
+    "image": "https://images.pokemontcg.io/sv5/104_hires.png",
+    "matched_card_id": "sv5-104",
+    "name": "Gengar ex"
+  },
+  "svp-131": {
+    "candidates_tried": [
+      "svp-131"
+    ],
+    "card_id": "svp-131",
+    "image": "https://images.pokemontcg.io/svp/131_hires.png",
+    "matched_card_id": "svp-131",
+    "name": "Kingdra ex"
+  },
+  "svp-44": {
+    "candidates_tried": [
+      "svp-44",
+      "svp-044"
+    ],
+    "card_id": "svp-44",
+    "image": "https://images.pokemontcg.io/svp/44_hires.png",
+    "matched_card_id": "svp-44",
+    "name": "Charmander"
+  },
+  "svp-46": {
+    "candidates_tried": [
+      "svp-46",
+      "svp-046"
+    ],
+    "card_id": "svp-46",
+    "image": "https://images.pokemontcg.io/svp/46_hires.png",
+    "matched_card_id": "svp-46",
+    "name": "Bulbasaur"
+  },
+  "svp-47": {
+    "candidates_tried": [
+      "svp-47",
+      "svp-047"
+    ],
+    "card_id": "svp-47",
+    "image": "https://images.pokemontcg.io/svp/47_hires.png",
+    "matched_card_id": "svp-47",
+    "name": "Charmander"
+  },
+  "svp-48": {
+    "candidates_tried": [
+      "svp-48",
+      "svp-048"
+    ],
+    "card_id": "svp-48",
+    "image": "https://images.pokemontcg.io/svp/48_hires.png",
+    "matched_card_id": "svp-48",
+    "name": "Squirtle"
+  },
+  "svp-51": {
+    "candidates_tried": [
+      "svp-51",
+      "svp-051"
+    ],
+    "card_id": "svp-51",
+    "image": "https://images.pokemontcg.io/svp/51_hires.png",
+    "matched_card_id": "svp-51",
+    "name": "Snorlax"
+  },
+  "svp-52": {
+    "candidates_tried": [
+      "svp-52",
+      "svp-052"
+    ],
+    "card_id": "svp-52",
+    "image": "https://images.pokemontcg.io/svp/52_hires.png",
+    "matched_card_id": "svp-52",
+    "name": "Mewtwo"
+  },
+  "swsh1-138": {
+    "candidates_tried": [
+      "swsh1-138"
+    ],
+    "card_id": "swsh1-138",
+    "image": "https://images.pokemontcg.io/swsh1/138_hires.png",
+    "matched_card_id": "swsh1-138",
+    "name": "Zacian V"
+  },
+  "swsh1-142": {
+    "candidates_tried": [
+      "swsh1-142"
+    ],
+    "card_id": "swsh1-142",
+    "image": "https://images.pokemontcg.io/swsh1/142_hires.png",
+    "matched_card_id": "swsh1-142",
+    "name": "Snorlax VMAX"
+  },
+  "swsh1-85": {
+    "candidates_tried": [
+      "swsh1-85",
+      "swsh1-085"
+    ],
+    "card_id": "swsh1-85",
+    "image": "https://images.pokemontcg.io/swsh1/85_hires.png",
+    "matched_card_id": "swsh1-85",
+    "name": "Gengar"
+  },
+  "swsh11-66": {
+    "candidates_tried": [
+      "swsh11-66",
+      "swsh11-066"
+    ],
+    "card_id": "swsh11-66",
+    "image": "https://images.pokemontcg.io/swsh11/66_hires.png",
+    "matched_card_id": "swsh11-66",
+    "name": "Gengar"
+  },
+  "swsh11tg-TG10": {
+    "candidates_tried": [
+      "swsh11tg-TG10"
+    ],
+    "card_id": "swsh11tg-TG10",
+    "image": "https://images.pokemontcg.io/swsh11tg/TG10_hires.png",
+    "matched_card_id": "swsh11tg-TG10",
+    "name": "Snorlax"
+  },
+  "swsh11tg-TG3": {
+    "candidates_tried": [
+      "swsh11tg-TG3",
+      "swsh11tg-TG03"
+    ],
+    "card_id": "swsh11tg-TG03",
+    "image": "https://images.pokemontcg.io/swsh11tg/TG03_hires.png",
+    "matched_card_id": "swsh11tg-TG03",
+    "name": "Charizard"
+  },
+  "swsh11tg-TG30": {
+    "candidates_tried": [
+      "swsh11tg-TG30"
+    ],
+    "card_id": "swsh11tg-TG30",
+    "image": "https://images.pokemontcg.io/swsh11tg/TG30_hires.png",
+    "matched_card_id": "swsh11tg-TG30",
+    "name": "Mew VMAX"
+  },
+  "swsh2-40": {
+    "candidates_tried": [
+      "swsh2-40",
+      "swsh2-040"
+    ],
+    "card_id": "swsh2-40",
+    "image": "https://images.pokemontcg.io/swsh2/40_hires.png",
+    "matched_card_id": "swsh2-40",
+    "name": "Gyarados"
+  },
+  "swsh3-117": {
+    "candidates_tried": [
+      "swsh3-117"
+    ],
+    "card_id": "swsh3-117",
+    "image": "https://images.pokemontcg.io/swsh3/117_hires.png",
+    "matched_card_id": "swsh3-117",
+    "name": "Eternatus VMAX"
+  },
+  "swsh3-2": {
+    "candidates_tried": [
+      "swsh3-2",
+      "swsh3-002"
+    ],
+    "card_id": "swsh3-2",
+    "image": "https://images.pokemontcg.io/swsh3/2_hires.png",
+    "matched_card_id": "swsh3-2",
+    "name": "Butterfree VMAX"
+  },
+  "swsh35-70": {
+    "candidates_tried": [
+      "swsh35-70"
+    ],
+    "card_id": "swsh35-70",
+    "image": "https://images.pokemontcg.io/swsh35/70_hires.png",
+    "matched_card_id": "swsh35-70",
+    "name": "Gardevoir V"
+  },
+  "swsh35-73": {
+    "candidates_tried": [
+      "swsh35-73"
+    ],
+    "card_id": "swsh35-73",
+    "image": "https://images.pokemontcg.io/swsh35/73_hires.png",
+    "matched_card_id": "swsh35-73",
+    "name": "Hop"
+  },
+  "swsh35-77": {
+    "candidates_tried": [
+      "swsh35-77"
+    ],
+    "card_id": "swsh35-77",
+    "image": "https://images.pokemontcg.io/swsh35/77_hires.png",
+    "matched_card_id": "swsh35-77",
+    "name": "Kabu"
+  },
+  "swsh4-102": {
+    "candidates_tried": [
+      "swsh4-102"
+    ],
+    "card_id": "swsh4-102",
+    "image": "https://images.pokemontcg.io/swsh4/102_hires.png",
+    "matched_card_id": "swsh4-102",
+    "name": "Zamazenta"
+  },
+  "swsh4-127": {
+    "candidates_tried": [
+      "swsh4-127"
+    ],
+    "card_id": "swsh4-127",
+    "image": "https://images.pokemontcg.io/swsh4/127_hires.png",
+    "matched_card_id": "swsh4-127",
+    "name": "Aegislash VMAX"
+  },
+  "swsh4-138": {
+    "candidates_tried": [
+      "swsh4-138"
+    ],
+    "card_id": "swsh4-138",
+    "image": "https://images.pokemontcg.io/swsh4/138_hires.png",
+    "matched_card_id": "swsh4-138",
+    "name": "Rayquaza"
+  },
+  "swsh4-140": {
+    "candidates_tried": [
+      "swsh4-140"
+    ],
+    "card_id": "swsh4-140",
+    "image": "https://images.pokemontcg.io/swsh4/140_hires.png",
+    "matched_card_id": "swsh4-140",
+    "name": "Togekiss V"
+  },
+  "swsh4-141": {
+    "candidates_tried": [
+      "swsh4-141"
+    ],
+    "card_id": "swsh4-141",
+    "image": "https://images.pokemontcg.io/swsh4/141_hires.png",
+    "matched_card_id": "swsh4-141",
+    "name": "Togekiss VMAX"
+  },
+  "swsh4-170": {
+    "candidates_tried": [
+      "swsh4-170"
+    ],
+    "card_id": "swsh4-170",
+    "image": "https://images.pokemontcg.io/swsh4/170_hires.png",
+    "matched_card_id": "swsh4-170",
+    "name": "Pikachu V"
+  },
+  "swsh4-171": {
+    "candidates_tried": [
+      "swsh4-171"
+    ],
+    "card_id": "swsh4-171",
+    "image": "https://images.pokemontcg.io/swsh4/171_hires.png",
+    "matched_card_id": "swsh4-171",
+    "name": "Ampharos V"
+  },
+  "swsh4-172": {
+    "candidates_tried": [
+      "swsh4-172"
+    ],
+    "card_id": "swsh4-172",
+    "image": "https://images.pokemontcg.io/swsh4/172_hires.png",
+    "matched_card_id": "swsh4-172",
+    "name": "Alakazam V"
+  },
+  "swsh4-178": {
+    "candidates_tried": [
+      "swsh4-178"
+    ],
+    "card_id": "swsh4-178",
+    "image": "https://images.pokemontcg.io/swsh4/178_hires.png",
+    "matched_card_id": "swsh4-178",
+    "name": "Togekiss V"
+  },
+  "swsh4-181": {
+    "candidates_tried": [
+      "swsh4-181"
+    ],
+    "card_id": "swsh4-181",
+    "image": "https://images.pokemontcg.io/swsh4/181_hires.png",
+    "matched_card_id": "swsh4-181",
+    "name": "Beauty"
+  },
+  "swsh4-185": {
+    "candidates_tried": [
+      "swsh4-185"
+    ],
+    "card_id": "swsh4-185",
+    "image": "https://images.pokemontcg.io/swsh4/185_hires.png",
+    "matched_card_id": "swsh4-185",
+    "name": "Pok\u00e9mon Center Lady"
+  },
+  "swsh4-190": {
+    "candidates_tried": [
+      "swsh4-190"
+    ],
+    "card_id": "swsh4-190",
+    "image": "https://images.pokemontcg.io/swsh4/190_hires.png",
+    "matched_card_id": "swsh4-190",
+    "name": "Aegislash VMAX"
+  },
+  "swsh4-193": {
+    "candidates_tried": [
+      "swsh4-193"
+    ],
+    "card_id": "swsh4-193",
+    "image": "https://images.pokemontcg.io/swsh4/193_hires.png",
+    "matched_card_id": "swsh4-193",
+    "name": "Bea"
+  },
+  "swsh4-195": {
+    "candidates_tried": [
+      "swsh4-195"
+    ],
+    "card_id": "swsh4-195",
+    "image": "https://images.pokemontcg.io/swsh4/195_hires.png",
+    "matched_card_id": "swsh4-195",
+    "name": "Leon"
+  },
+  "swsh4-201": {
+    "candidates_tried": [
+      "swsh4-201"
+    ],
+    "card_id": "swsh4-201",
+    "image": "https://images.pokemontcg.io/swsh4/201_hires.png",
+    "matched_card_id": "swsh4-201",
+    "name": "Hero's Medal"
+  },
+  "swsh4-23": {
+    "candidates_tried": [
+      "swsh4-23",
+      "swsh4-023"
+    ],
+    "card_id": "swsh4-23",
+    "image": "https://images.pokemontcg.io/swsh4/23_hires.png",
+    "matched_card_id": "swsh4-23",
+    "name": "Charmander"
+  },
+  "swsh4-25": {
+    "candidates_tried": [
+      "swsh4-25",
+      "swsh4-025"
+    ],
+    "card_id": "swsh4-25",
+    "image": "https://images.pokemontcg.io/swsh4/25_hires.png",
+    "matched_card_id": "swsh4-25",
+    "name": "Charizard"
+  },
+  "swsh4-37": {
+    "candidates_tried": [
+      "swsh4-37",
+      "swsh4-037"
+    ],
+    "card_id": "swsh4-37",
+    "image": "https://images.pokemontcg.io/swsh4/37_hires.png",
+    "matched_card_id": "swsh4-37",
+    "name": "Galarian Darmanitan VMAX"
+  },
+  "swsh4-44": {
+    "candidates_tried": [
+      "swsh4-44",
+      "swsh4-044"
+    ],
+    "card_id": "swsh4-44",
+    "image": "https://images.pokemontcg.io/swsh4/44_hires.png",
+    "matched_card_id": "swsh4-44",
+    "name": "Pikachu VMAX"
+  },
+  "swsh4-49": {
+    "candidates_tried": [
+      "swsh4-49",
+      "swsh4-049"
+    ],
+    "card_id": "swsh4-49",
+    "image": "https://images.pokemontcg.io/swsh4/49_hires.png",
+    "matched_card_id": "swsh4-49",
+    "name": "Ampharos V"
+  },
+  "swsh4-50": {
+    "candidates_tried": [
+      "swsh4-50",
+      "swsh4-050"
+    ],
+    "card_id": "swsh4-50",
+    "image": "https://images.pokemontcg.io/swsh4/50_hires.png",
+    "matched_card_id": "swsh4-50",
+    "name": "Raikou"
+  },
+  "swsh4-82": {
+    "candidates_tried": [
+      "swsh4-82",
+      "swsh4-082"
+    ],
+    "card_id": "swsh4-82",
+    "image": "https://images.pokemontcg.io/swsh4/82_hires.png",
+    "matched_card_id": "swsh4-82",
+    "name": "Zacian"
+  },
+  "swsh4-9": {
+    "candidates_tried": [
+      "swsh4-9",
+      "swsh4-009"
+    ],
+    "card_id": "swsh4-9",
+    "image": "https://images.pokemontcg.io/swsh4/9_hires.png",
+    "matched_card_id": "swsh4-9",
+    "name": "Celebi"
+  },
+  "swsh45-17": {
+    "candidates_tried": [
+      "swsh45-17",
+      "swsh45-017"
+    ],
+    "card_id": "swsh45-17",
+    "image": "https://images.pokemontcg.io/swsh45/17_hires.png",
+    "matched_card_id": "swsh45-17",
+    "name": "Reshiram"
+  },
+  "swsh45-21": {
+    "candidates_tried": [
+      "swsh45-21",
+      "swsh45-021"
+    ],
+    "card_id": "swsh45-21",
+    "image": "https://images.pokemontcg.io/swsh45/21_hires.png",
+    "matched_card_id": "swsh45-21",
+    "name": "Kyogre"
+  },
+  "swsh45-38": {
+    "candidates_tried": [
+      "swsh45-38",
+      "swsh45-038"
+    ],
+    "card_id": "swsh45-38",
+    "image": "https://images.pokemontcg.io/swsh45/38_hires.png",
+    "matched_card_id": "swsh45-38",
+    "name": "Morpeko VMAX"
+  },
+  "swsh45-46": {
+    "candidates_tried": [
+      "swsh45-46",
+      "swsh45-046"
+    ],
+    "card_id": "swsh45-46",
+    "image": "https://images.pokemontcg.io/swsh45/46_hires.png",
+    "matched_card_id": "swsh45-46",
+    "name": "Yveltal"
+  },
+  "swsh45-65": {
+    "candidates_tried": [
+      "swsh45-65",
+      "swsh45-065"
+    ],
+    "card_id": "swsh45-65",
+    "image": "https://images.pokemontcg.io/swsh45/65_hires.png",
+    "matched_card_id": "swsh45-65",
+    "name": "Ball Guy"
+  },
+  "swsh45-66": {
+    "candidates_tried": [
+      "swsh45-66",
+      "swsh45-066"
+    ],
+    "card_id": "swsh45-66",
+    "image": "https://images.pokemontcg.io/swsh45/66_hires.png",
+    "matched_card_id": "swsh45-66",
+    "name": "Bird Keeper"
+  },
+  "swsh45-68": {
+    "candidates_tried": [
+      "swsh45-68",
+      "swsh45-068"
+    ],
+    "card_id": "swsh45-68",
+    "image": "https://images.pokemontcg.io/swsh45/68_hires.png",
+    "matched_card_id": "swsh45-68",
+    "name": "Gym Trainer"
+  },
+  "swsh45-71": {
+    "candidates_tried": [
+      "swsh45-71",
+      "swsh45-071"
+    ],
+    "card_id": "swsh45-71",
+    "image": "https://images.pokemontcg.io/swsh45/71_hires.png",
+    "matched_card_id": "swsh45-71",
+    "name": "Rose"
+  },
+  "swsh45-73": {
+    "candidates_tried": [
+      "swsh45-73",
+      "swsh45-073"
+    ],
+    "card_id": "swsh45-73",
+    "image": "https://images.pokemontcg.io/swsh45/73_hires.png",
+    "matched_card_id": "swsh45-73",
+    "name": "Alcremie VMAX"
+  },
+  "swsh45sv-SV101": {
+    "candidates_tried": [
+      "swsh45sv-SV101"
+    ],
+    "card_id": "swsh45sv-SV101",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV101_hires.png",
+    "matched_card_id": "swsh45sv-SV101",
+    "name": "Rookidee"
+  },
+  "swsh45sv-SV11": {
+    "candidates_tried": [
+      "swsh45sv-SV11",
+      "swsh45sv-SV011"
+    ],
+    "card_id": "swsh45sv-SV011",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV011_hires.png",
+    "matched_card_id": "swsh45sv-SV011",
+    "name": "Eldegoss"
+  },
+  "swsh45sv-SV112": {
+    "candidates_tried": [
+      "swsh45sv-SV112"
+    ],
+    "card_id": "swsh45sv-SV112",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV112_hires.png",
+    "matched_card_id": "swsh45sv-SV112",
+    "name": "Toxtricity V"
+  },
+  "swsh45sv-SV116": {
+    "candidates_tried": [
+      "swsh45sv-SV116"
+    ],
+    "card_id": "swsh45sv-SV116",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV116_hires.png",
+    "matched_card_id": "swsh45sv-SV116",
+    "name": "Grimmsnarl V"
+  },
+  "swsh45sv-SV12": {
+    "candidates_tried": [
+      "swsh45sv-SV12",
+      "swsh45sv-SV012"
+    ],
+    "card_id": "swsh45sv-SV012",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV012_hires.png",
+    "matched_card_id": "swsh45sv-SV012",
+    "name": "Applin"
+  },
+  "swsh45sv-SV121": {
+    "candidates_tried": [
+      "swsh45sv-SV121"
+    ],
+    "card_id": "swsh45sv-SV121",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV121_hires.png",
+    "matched_card_id": "swsh45sv-SV121",
+    "name": "Eternatus V"
+  },
+  "swsh45sv-SV16": {
+    "candidates_tried": [
+      "swsh45sv-SV16",
+      "swsh45sv-SV016"
+    ],
+    "card_id": "swsh45sv-SV016",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV016_hires.png",
+    "matched_card_id": "swsh45sv-SV016",
+    "name": "Raboot"
+  },
+  "swsh45sv-SV21": {
+    "candidates_tried": [
+      "swsh45sv-SV21",
+      "swsh45sv-SV021"
+    ],
+    "card_id": "swsh45sv-SV021",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV021_hires.png",
+    "matched_card_id": "swsh45sv-SV021",
+    "name": "Galarian Mr. Rime"
+  },
+  "swsh45sv-SV22": {
+    "candidates_tried": [
+      "swsh45sv-SV22",
+      "swsh45sv-SV022"
+    ],
+    "card_id": "swsh45sv-SV022",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV022_hires.png",
+    "matched_card_id": "swsh45sv-SV022",
+    "name": "Suicune"
+  },
+  "swsh45sv-SV25": {
+    "candidates_tried": [
+      "swsh45sv-SV25",
+      "swsh45sv-SV025"
+    ],
+    "card_id": "swsh45sv-SV025",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV025_hires.png",
+    "matched_card_id": "swsh45sv-SV025",
+    "name": "Sobble"
+  },
+  "swsh45sv-SV29": {
+    "candidates_tried": [
+      "swsh45sv-SV29",
+      "swsh45sv-SV029"
+    ],
+    "card_id": "swsh45sv-SV029",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV029_hires.png",
+    "matched_card_id": "swsh45sv-SV029",
+    "name": "Drednaw"
+  },
+  "swsh45sv-SV37": {
+    "candidates_tried": [
+      "swsh45sv-SV37",
+      "swsh45sv-SV037"
+    ],
+    "card_id": "swsh45sv-SV037",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV037_hires.png",
+    "matched_card_id": "swsh45sv-SV037",
+    "name": "Arctovish"
+  },
+  "swsh45sv-SV39": {
+    "candidates_tried": [
+      "swsh45sv-SV39",
+      "swsh45sv-SV039"
+    ],
+    "card_id": "swsh45sv-SV039",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV039_hires.png",
+    "matched_card_id": "swsh45sv-SV039",
+    "name": "Yamper"
+  },
+  "swsh45sv-SV41": {
+    "candidates_tried": [
+      "swsh45sv-SV41",
+      "swsh45sv-SV041"
+    ],
+    "card_id": "swsh45sv-SV041",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV041_hires.png",
+    "matched_card_id": "swsh45sv-SV041",
+    "name": "Toxel"
+  },
+  "swsh45sv-SV44": {
+    "candidates_tried": [
+      "swsh45sv-SV44",
+      "swsh45sv-SV044"
+    ],
+    "card_id": "swsh45sv-SV044",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV044_hires.png",
+    "matched_card_id": "swsh45sv-SV044",
+    "name": "Morpeko"
+  },
+  "swsh45sv-SV46": {
+    "candidates_tried": [
+      "swsh45sv-SV46",
+      "swsh45sv-SV046"
+    ],
+    "card_id": "swsh45sv-SV046",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV046_hires.png",
+    "matched_card_id": "swsh45sv-SV046",
+    "name": "Arctozolt"
+  },
+  "swsh45sv-SV47": {
+    "candidates_tried": [
+      "swsh45sv-SV47",
+      "swsh45sv-SV047"
+    ],
+    "card_id": "swsh45sv-SV047",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV047_hires.png",
+    "matched_card_id": "swsh45sv-SV047",
+    "name": "Galarian Ponyta"
+  },
+  "swsh45sv-SV51": {
+    "candidates_tried": [
+      "swsh45sv-SV51",
+      "swsh45sv-SV051"
+    ],
+    "card_id": "swsh45sv-SV051",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV051_hires.png",
+    "matched_card_id": "swsh45sv-SV051",
+    "name": "Dedenne"
+  },
+  "swsh45sv-SV55": {
+    "candidates_tried": [
+      "swsh45sv-SV55",
+      "swsh45sv-SV055"
+    ],
+    "card_id": "swsh45sv-SV055",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV055_hires.png",
+    "matched_card_id": "swsh45sv-SV055",
+    "name": "Hattrem"
+  },
+  "swsh45sv-SV58": {
+    "candidates_tried": [
+      "swsh45sv-SV58",
+      "swsh45sv-SV058"
+    ],
+    "card_id": "swsh45sv-SV058",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV058_hires.png",
+    "matched_card_id": "swsh45sv-SV058",
+    "name": "Alcremie"
+  },
+  "swsh45sv-SV60": {
+    "candidates_tried": [
+      "swsh45sv-SV60",
+      "swsh45sv-SV060"
+    ],
+    "card_id": "swsh45sv-SV060",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV060_hires.png",
+    "matched_card_id": "swsh45sv-SV060",
+    "name": "Dreepy"
+  },
+  "swsh45sv-SV63": {
+    "candidates_tried": [
+      "swsh45sv-SV63",
+      "swsh45sv-SV063"
+    ],
+    "card_id": "swsh45sv-SV063",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV063_hires.png",
+    "matched_card_id": "swsh45sv-SV063",
+    "name": "Galarian Farfetch'd"
+  },
+  "swsh45sv-SV64": {
+    "candidates_tried": [
+      "swsh45sv-SV64",
+      "swsh45sv-SV064"
+    ],
+    "card_id": "swsh45sv-SV064",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV064_hires.png",
+    "matched_card_id": "swsh45sv-SV064",
+    "name": "Galarian Sirfetch'd"
+  },
+  "swsh45sv-SV65": {
+    "candidates_tried": [
+      "swsh45sv-SV65",
+      "swsh45sv-SV065"
+    ],
+    "card_id": "swsh45sv-SV065",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV065_hires.png",
+    "matched_card_id": "swsh45sv-SV065",
+    "name": "Galarian Yamask"
+  },
+  "swsh45sv-SV76": {
+    "candidates_tried": [
+      "swsh45sv-SV76",
+      "swsh45sv-SV076"
+    ],
+    "card_id": "swsh45sv-SV076",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV076_hires.png",
+    "matched_card_id": "swsh45sv-SV076",
+    "name": "Koffing"
+  },
+  "swsh45sv-SV77": {
+    "candidates_tried": [
+      "swsh45sv-SV77",
+      "swsh45sv-SV077"
+    ],
+    "card_id": "swsh45sv-SV077",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV077_hires.png",
+    "matched_card_id": "swsh45sv-SV077",
+    "name": "Galarian Weezing"
+  },
+  "swsh45sv-SV80": {
+    "candidates_tried": [
+      "swsh45sv-SV80",
+      "swsh45sv-SV080"
+    ],
+    "card_id": "swsh45sv-SV080",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV080_hires.png",
+    "matched_card_id": "swsh45sv-SV080",
+    "name": "Galarian Obstagoon"
+  },
+  "swsh45sv-SV84": {
+    "candidates_tried": [
+      "swsh45sv-SV84",
+      "swsh45sv-SV084"
+    ],
+    "card_id": "swsh45sv-SV084",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV084_hires.png",
+    "matched_card_id": "swsh45sv-SV084",
+    "name": "Morgrem"
+  },
+  "swsh45sv-SV85": {
+    "candidates_tried": [
+      "swsh45sv-SV85",
+      "swsh45sv-SV085"
+    ],
+    "card_id": "swsh45sv-SV085",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV085_hires.png",
+    "matched_card_id": "swsh45sv-SV085",
+    "name": "Grimmsnarl"
+  },
+  "swsh45sv-SV86": {
+    "candidates_tried": [
+      "swsh45sv-SV86",
+      "swsh45sv-SV086"
+    ],
+    "card_id": "swsh45sv-SV086",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV086_hires.png",
+    "matched_card_id": "swsh45sv-SV086",
+    "name": "Galarian Meowth"
+  },
+  "swsh45sv-SV91": {
+    "candidates_tried": [
+      "swsh45sv-SV91",
+      "swsh45sv-SV091"
+    ],
+    "card_id": "swsh45sv-SV091",
+    "image": "https://images.pokemontcg.io/swsh45sv/SV091_hires.png",
+    "matched_card_id": "swsh45sv-SV091",
+    "name": "Copperajah"
+  },
+  "swsh5-110": {
+    "candidates_tried": [
+      "swsh5-110"
+    ],
+    "card_id": "swsh5-110",
+    "image": "https://images.pokemontcg.io/swsh5/110_hires.png",
+    "matched_card_id": "swsh5-110",
+    "name": "Corviknight VMAX"
+  },
+  "swsh5-142": {
+    "candidates_tried": [
+      "swsh5-142"
+    ],
+    "card_id": "swsh5-142",
+    "image": "https://images.pokemontcg.io/swsh5/142_hires.png",
+    "matched_card_id": "swsh5-142",
+    "name": "Kricketune V"
+  },
+  "swsh5-154": {
+    "candidates_tried": [
+      "swsh5-154"
+    ],
+    "card_id": "swsh5-154",
+    "image": "https://images.pokemontcg.io/swsh5/154_hires.png",
+    "matched_card_id": "swsh5-154",
+    "name": "Tyranitar V"
+  },
+  "swsh5-159": {
+    "candidates_tried": [
+      "swsh5-159"
+    ],
+    "card_id": "swsh5-159",
+    "image": "https://images.pokemontcg.io/swsh5/159_hires.png",
+    "matched_card_id": "swsh5-159",
+    "name": "Cheryl"
+  },
+  "swsh5-166": {
+    "candidates_tried": [
+      "swsh5-166"
+    ],
+    "card_id": "swsh5-166",
+    "image": "https://images.pokemontcg.io/swsh5/166_hires.png",
+    "matched_card_id": "swsh5-166",
+    "name": "Tapu Koko VMAX"
+  },
+  "swsh5-168": {
+    "candidates_tried": [
+      "swsh5-168"
+    ],
+    "card_id": "swsh5-168",
+    "image": "https://images.pokemontcg.io/swsh5/168_hires.png",
+    "matched_card_id": "swsh5-168",
+    "name": "Single Strike Urshifu VMAX"
+  },
+  "swsh5-180": {
+    "candidates_tried": [
+      "swsh5-180"
+    ],
+    "card_id": "swsh5-180",
+    "image": "https://images.pokemontcg.io/swsh5/180_hires.png",
+    "matched_card_id": "swsh5-180",
+    "name": "Exp. Share"
+  },
+  "swsh5-182": {
+    "candidates_tried": [
+      "swsh5-182"
+    ],
+    "card_id": "swsh5-182",
+    "image": "https://images.pokemontcg.io/swsh5/182_hires.png",
+    "matched_card_id": "swsh5-182",
+    "name": "Rapid Strike Energy"
+  },
+  "swsh5-86": {
+    "candidates_tried": [
+      "swsh5-86",
+      "swsh5-086"
+    ],
+    "card_id": "swsh5-86",
+    "image": "https://images.pokemontcg.io/swsh5/86_hires.png",
+    "matched_card_id": "swsh5-86",
+    "name": "Single Strike Urshifu VMAX"
+  },
+  "swsh5-88": {
+    "candidates_tried": [
+      "swsh5-88",
+      "swsh5-088"
+    ],
+    "card_id": "swsh5-88",
+    "image": "https://images.pokemontcg.io/swsh5/88_hires.png",
+    "matched_card_id": "swsh5-88",
+    "name": "Rapid Strike Urshifu VMAX"
+  },
+  "swsh5-97": {
+    "candidates_tried": [
+      "swsh5-97",
+      "swsh5-097"
+    ],
+    "card_id": "swsh5-97",
+    "image": "https://images.pokemontcg.io/swsh5/97_hires.png",
+    "matched_card_id": "swsh5-97",
+    "name": "Tyranitar V"
+  },
+  "swsh6-100": {
+    "candidates_tried": [
+      "swsh6-100"
+    ],
+    "card_id": "swsh6-100",
+    "image": "https://images.pokemontcg.io/swsh6/100_hires.png",
+    "matched_card_id": "swsh6-100",
+    "name": "Galarian Slowking VMAX"
+  },
+  "swsh6-112": {
+    "candidates_tried": [
+      "swsh6-112"
+    ],
+    "card_id": "swsh6-112",
+    "image": "https://images.pokemontcg.io/swsh6/112_hires.png",
+    "matched_card_id": "swsh6-112",
+    "name": "Metagross V"
+  },
+  "swsh6-113": {
+    "candidates_tried": [
+      "swsh6-113"
+    ],
+    "card_id": "swsh6-113",
+    "image": "https://images.pokemontcg.io/swsh6/113_hires.png",
+    "matched_card_id": "swsh6-113",
+    "name": "Metagross VMAX"
+  },
+  "swsh6-118": {
+    "candidates_tried": [
+      "swsh6-118"
+    ],
+    "card_id": "swsh6-118",
+    "image": "https://images.pokemontcg.io/swsh6/118_hires.png",
+    "matched_card_id": "swsh6-118",
+    "name": "Porygon-Z"
+  },
+  "swsh6-119": {
+    "candidates_tried": [
+      "swsh6-119"
+    ],
+    "card_id": "swsh6-119",
+    "image": "https://images.pokemontcg.io/swsh6/119_hires.png",
+    "matched_card_id": "swsh6-119",
+    "name": "Blissey V"
+  },
+  "swsh6-161": {
+    "candidates_tried": [
+      "swsh6-161"
+    ],
+    "card_id": "swsh6-161",
+    "image": "https://images.pokemontcg.io/swsh6/161_hires.png",
+    "matched_card_id": "swsh6-161",
+    "name": "Blaziken V"
+  },
+  "swsh6-164": {
+    "candidates_tried": [
+      "swsh6-164"
+    ],
+    "card_id": "swsh6-164",
+    "image": "https://images.pokemontcg.io/swsh6/164_hires.png",
+    "matched_card_id": "swsh6-164",
+    "name": "Ice Rider Calyrex V"
+  },
+  "swsh6-170": {
+    "candidates_tried": [
+      "swsh6-170"
+    ],
+    "card_id": "swsh6-170",
+    "image": "https://images.pokemontcg.io/swsh6/170_hires.png",
+    "matched_card_id": "swsh6-170",
+    "name": "Galarian Articuno V"
+  },
+  "swsh6-176": {
+    "candidates_tried": [
+      "swsh6-176"
+    ],
+    "card_id": "swsh6-176",
+    "image": "https://images.pokemontcg.io/swsh6/176_hires.png",
+    "matched_card_id": "swsh6-176",
+    "name": "Galarian Moltres V"
+  },
+  "swsh6-181": {
+    "candidates_tried": [
+      "swsh6-181"
+    ],
+    "card_id": "swsh6-181",
+    "image": "https://images.pokemontcg.io/swsh6/181_hires.png",
+    "matched_card_id": "swsh6-181",
+    "name": "Metagross V"
+  },
+  "swsh6-185": {
+    "candidates_tried": [
+      "swsh6-185"
+    ],
+    "card_id": "swsh6-185",
+    "image": "https://images.pokemontcg.io/swsh6/185_hires.png",
+    "matched_card_id": "swsh6-185",
+    "name": "Tornadus V"
+  },
+  "swsh6-187": {
+    "candidates_tried": [
+      "swsh6-187"
+    ],
+    "card_id": "swsh6-187",
+    "image": "https://images.pokemontcg.io/swsh6/187_hires.png",
+    "matched_card_id": "swsh6-187",
+    "name": "Avery"
+  },
+  "swsh6-195": {
+    "candidates_tried": [
+      "swsh6-195"
+    ],
+    "card_id": "swsh6-195",
+    "image": "https://images.pokemontcg.io/swsh6/195_hires.png",
+    "matched_card_id": "swsh6-195",
+    "name": "Melony"
+  },
+  "swsh6-20": {
+    "candidates_tried": [
+      "swsh6-20",
+      "swsh6-020"
+    ],
+    "card_id": "swsh6-20",
+    "image": "https://images.pokemontcg.io/swsh6/20_hires.png",
+    "matched_card_id": "swsh6-20",
+    "name": "Blaziken V"
+  },
+  "swsh6-200": {
+    "candidates_tried": [
+      "swsh6-200"
+    ],
+    "card_id": "swsh6-200",
+    "image": "https://images.pokemontcg.io/swsh6/200_hires.png",
+    "matched_card_id": "swsh6-200",
+    "name": "Blaziken VMAX"
+  },
+  "swsh6-53": {
+    "candidates_tried": [
+      "swsh6-53",
+      "swsh6-053"
+    ],
+    "card_id": "swsh6-53",
+    "image": "https://images.pokemontcg.io/swsh6/53_hires.png",
+    "matched_card_id": "swsh6-53",
+    "name": "Zeraora V"
+  },
+  "swsh6-57": {
+    "candidates_tried": [
+      "swsh6-57",
+      "swsh6-057"
+    ],
+    "card_id": "swsh6-57",
+    "image": "https://images.pokemontcg.io/swsh6/57_hires.png",
+    "matched_card_id": "swsh6-57",
+    "name": "Gengar"
+  },
+  "swsh6-58": {
+    "candidates_tried": [
+      "swsh6-58",
+      "swsh6-058"
+    ],
+    "card_id": "swsh6-58",
+    "image": "https://images.pokemontcg.io/swsh6/58_hires.png",
+    "matched_card_id": "swsh6-58",
+    "name": "Galarian Articuno V"
+  },
+  "swsh6-7": {
+    "candidates_tried": [
+      "swsh6-7",
+      "swsh6-007"
+    ],
+    "card_id": "swsh6-7",
+    "image": "https://images.pokemontcg.io/swsh6/7_hires.png",
+    "matched_card_id": "swsh6-7",
+    "name": "Celebi V"
+  },
+  "swsh6-75": {
+    "candidates_tried": [
+      "swsh6-75",
+      "swsh6-075"
+    ],
+    "card_id": "swsh6-75",
+    "image": "https://images.pokemontcg.io/swsh6/75_hires.png",
+    "matched_card_id": "swsh6-75",
+    "name": "Shadow Rider Calyrex VMAX"
+  },
+  "swsh6-80": {
+    "candidates_tried": [
+      "swsh6-80",
+      "swsh6-080"
+    ],
+    "card_id": "swsh6-80",
+    "image": "https://images.pokemontcg.io/swsh6/80_hires.png",
+    "matched_card_id": "swsh6-80",
+    "name": "Galarian Zapdos V"
+  },
+  "swsh6-99": {
+    "candidates_tried": [
+      "swsh6-99",
+      "swsh6-099"
+    ],
+    "card_id": "swsh6-99",
+    "image": "https://images.pokemontcg.io/swsh6/99_hires.png",
+    "matched_card_id": "swsh6-99",
+    "name": "Galarian Slowking V"
+  },
+  "swsh7-169": {
+    "candidates_tried": [
+      "swsh7-169"
+    ],
+    "card_id": "swsh7-169",
+    "image": "https://images.pokemontcg.io/swsh7/169_hires.png",
+    "matched_card_id": "swsh7-169",
+    "name": "Flareon V"
+  },
+  "swsh8-104": {
+    "candidates_tried": [
+      "swsh8-104"
+    ],
+    "card_id": "swsh8-104",
+    "image": "https://images.pokemontcg.io/swsh8/104_hires.png",
+    "matched_card_id": "swsh8-104",
+    "name": "Boltund VMAX"
+  },
+  "swsh8-156": {
+    "candidates_tried": [
+      "swsh8-156"
+    ],
+    "card_id": "swsh8-156",
+    "image": "https://images.pokemontcg.io/swsh8/156_hires.png",
+    "matched_card_id": "swsh8-156",
+    "name": "Gengar V"
+  },
+  "swsh8-157": {
+    "candidates_tried": [
+      "swsh8-157"
+    ],
+    "card_id": "swsh8-157",
+    "image": "https://images.pokemontcg.io/swsh8/157_hires.png",
+    "matched_card_id": "swsh8-157",
+    "name": "Gengar VMAX"
+  },
+  "swsh8-245": {
+    "candidates_tried": [
+      "swsh8-245"
+    ],
+    "card_id": "swsh8-245",
+    "image": "https://images.pokemontcg.io/swsh8/245_hires.png",
+    "matched_card_id": "swsh8-245",
+    "name": "Celebi V"
+  },
+  "swsh8-261": {
+    "candidates_tried": [
+      "swsh8-261"
+    ],
+    "card_id": "swsh8-261",
+    "image": "https://images.pokemontcg.io/swsh8/261_hires.png",
+    "matched_card_id": "swsh8-261",
+    "name": "Schoolboy"
+  },
+  "swsh8-267": {
+    "candidates_tried": [
+      "swsh8-267"
+    ],
+    "card_id": "swsh8-267",
+    "image": "https://images.pokemontcg.io/swsh8/267_hires.png",
+    "matched_card_id": "swsh8-267",
+    "name": "Boltund VMAX"
+  },
+  "swsh9tg-TG21": {
+    "candidates_tried": [
+      "swsh9tg-TG21"
+    ],
+    "card_id": "swsh9tg-TG21",
+    "image": "https://images.pokemontcg.io/swsh9tg/TG21_hires.png",
+    "matched_card_id": "swsh9tg-TG21",
+    "name": "Rapid Strike Urshifu VMAX"
+  },
+  "swshp-SWSH129": {
+    "candidates_tried": [
+      "swshp-SWSH129"
+    ],
+    "card_id": "swshp-SWSH129",
+    "image": "https://images.pokemontcg.io/swshp/SWSH129_hires.png",
+    "matched_card_id": "swshp-SWSH129",
+    "name": "Umbreon"
+  },
+  "swshp-SWSH136": {
+    "candidates_tried": [
+      "swshp-SWSH136"
+    ],
+    "card_id": "swshp-SWSH136",
+    "image": "https://images.pokemontcg.io/swshp/SWSH136_hires.png",
+    "matched_card_id": "swshp-SWSH136",
+    "name": "Mimikyu \u03b4"
+  },
+  "swshp-SWSH137": {
+    "candidates_tried": [
+      "swshp-SWSH137"
+    ],
+    "card_id": "swshp-SWSH137",
+    "image": "https://images.pokemontcg.io/swshp/SWSH137_hires.png",
+    "matched_card_id": "swshp-SWSH137",
+    "name": "Light Toxtricity"
+  },
+  "swshp-SWSH138": {
+    "candidates_tried": [
+      "swshp-SWSH138"
+    ],
+    "card_id": "swshp-SWSH138",
+    "image": "https://images.pokemontcg.io/swshp/SWSH138_hires.png",
+    "matched_card_id": "swshp-SWSH138",
+    "name": "Hydreigon C"
+  },
+  "swshp-SWSH144": {
+    "candidates_tried": [
+      "swshp-SWSH144"
+    ],
+    "card_id": "swshp-SWSH144",
+    "image": "https://images.pokemontcg.io/swshp/SWSH144_hires.png",
+    "matched_card_id": "swshp-SWSH144",
+    "name": "Greninja \u2605"
+  },
+  "swshp-SWSH145": {
+    "candidates_tried": [
+      "swshp-SWSH145"
+    ],
+    "card_id": "swshp-SWSH145",
+    "image": "https://images.pokemontcg.io/swshp/SWSH145_hires.png",
+    "matched_card_id": "swshp-SWSH145",
+    "name": "Pikachu V"
+  },
+  "swshp-SWSH146": {
+    "candidates_tried": [
+      "swshp-SWSH146"
+    ],
+    "card_id": "swshp-SWSH146",
+    "image": "https://images.pokemontcg.io/swshp/SWSH146_hires.png",
+    "matched_card_id": "swshp-SWSH146",
+    "name": "Pok\u00e9 Ball"
+  },
+  "swshp-SWSH195": {
+    "candidates_tried": [
+      "swshp-SWSH195",
+      "swshp-195",
+      "swshp-195a"
+    ],
+    "card_id": "swshp-SWSH195",
+    "error": "",
+    "image": "https://images.pokemontcg.io/swshp/SWSH195_hires.png",
+    "matched_card_id": "swshp-SWSH195",
+    "name": "Leafeon VSTAR"
+  },
+  "swshp-SWSH234": {
+    "candidates_tried": [
+      "swshp-SWSH234"
+    ],
+    "card_id": "swshp-SWSH234",
+    "image": "https://images.pokemontcg.io/swshp/SWSH234_hires.png",
+    "matched_card_id": "swshp-SWSH234",
+    "name": "Pikachu"
+  },
+  "swshp-SWSH260": {
+    "candidates_tried": [
+      "swshp-SWSH260"
+    ],
+    "card_id": "swshp-SWSH260",
+    "image": "https://images.pokemontcg.io/swshp/SWSH260_hires.png",
+    "matched_card_id": "swshp-SWSH260",
+    "name": "Charizard V"
+  },
+  "swshp-SWSH262": {
+    "candidates_tried": [
+      "swshp-SWSH262"
+    ],
+    "card_id": "swshp-SWSH262",
+    "image": "https://images.pokemontcg.io/swshp/SWSH262_hires.png",
+    "matched_card_id": "swshp-SWSH262",
+    "name": "Charizard VSTAR"
+  },
+  "swshp-SWSH291": {
+    "candidates_tried": [
+      "swshp-SWSH291"
+    ],
+    "card_id": "swshp-SWSH291",
+    "image": "https://images.pokemontcg.io/swshp/SWSH291_hires.png",
+    "matched_card_id": "swshp-SWSH291",
+    "name": "Lucario VSTAR"
+  },
+  "swshp-SWSH61": {
+    "candidates_tried": [
+      "swshp-SWSH61",
+      "swshp-SWSH061"
+    ],
+    "card_id": "swshp-SWSH061",
+    "image": "https://images.pokemontcg.io/swshp/SWSH061_hires.png",
+    "matched_card_id": "swshp-SWSH061",
+    "name": "Pikachu V"
+  },
+  "swshp-SWSH92": {
+    "candidates_tried": [
+      "swshp-SWSH92",
+      "swshp-SWSH092"
+    ],
+    "card_id": "swshp-SWSH092",
+    "image": "https://images.pokemontcg.io/swshp/SWSH092_hires.png",
+    "matched_card_id": "swshp-SWSH092",
+    "name": "Charmander"
+  },
+  "swshp-SWSH95": {
+    "candidates_tried": [
+      "swshp-SWSH95",
+      "swshp-SWSH095"
+    ],
+    "card_id": "swshp-SWSH095",
+    "image": "https://images.pokemontcg.io/swshp/SWSH095_hires.png",
+    "matched_card_id": "swshp-SWSH095",
+    "name": "Eevee"
+  },
+  "tcgclassic-14": {
+    "candidates_tried": [
+      "tcgclassic-14"
+    ],
+    "card_id": "tcgclassic-14",
+    "error": "",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/m5pulj3f4rcpfsey/1600.jpg",
+    "matched_card_id": "tcgclassic-14",
+    "name": "Mewtwo",
+    "source": "manual_override"
+  },
+  "tcgclassic-3": {
+    "candidates_tried": [
+      "tcgclassic-3",
+      "tcgclassic-003"
+    ],
+    "card_id": "ru1-1",
+    "error": "",
+    "image": "https://images.pokemontcg.io/ru1/1_hires.png",
+    "matched_card_id": "ru1-1",
+    "name": "Venusaur",
+    "source": "pokemontcgsdk"
+  },
+  "tcgclassic-8": {
+    "candidates_tried": [
+      "tcgclassic-8"
+    ],
+    "card_id": "tcgclassic-8",
+    "error": "",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/527943_in_1000x1000.jpg",
+    "matched_card_id": "tcgclassic-8",
+    "name": "Pikachu",
+    "source": "manual_override"
+  },
+  "xy12-1": {
+    "candidates_tried": [
+      "xy12-1"
+    ],
+    "card_id": "xy12-1",
+    "image": "https://images.pokemontcg.io/xy12/1_hires.png",
+    "matched_card_id": "xy12-1",
+    "name": "Venusaur-EX"
+  },
+  "xy12-10": {
+    "candidates_tried": [
+      "xy12-10"
+    ],
+    "card_id": "xy12-10",
+    "image": "https://images.pokemontcg.io/xy12/10_hires.png",
+    "matched_card_id": "xy12-10",
+    "name": "Charmeleon"
+  },
+  "xy12-102": {
+    "candidates_tried": [
+      "xy12-102"
+    ],
+    "card_id": "xy12-102",
+    "image": "https://images.pokemontcg.io/xy12/102_hires.png",
+    "matched_card_id": "xy12-102",
+    "name": "M Blastoise-EX"
+  },
+  "xy12-103": {
+    "candidates_tried": [
+      "xy12-103"
+    ],
+    "card_id": "xy12-103",
+    "image": "https://images.pokemontcg.io/xy12/103_hires.png",
+    "matched_card_id": "xy12-103",
+    "name": "Mewtwo-EX"
+  },
+  "xy12-104": {
+    "candidates_tried": [
+      "xy12-104"
+    ],
+    "card_id": "xy12-104",
+    "image": "https://images.pokemontcg.io/xy12/104_hires.png",
+    "matched_card_id": "xy12-104",
+    "name": "Pidgeot-EX"
+  },
+  "xy12-105": {
+    "candidates_tried": [
+      "xy12-105"
+    ],
+    "card_id": "xy12-105",
+    "image": "https://images.pokemontcg.io/xy12/105_hires.png",
+    "matched_card_id": "xy12-105",
+    "name": "M Pidgeot-EX"
+  },
+  "xy12-106": {
+    "candidates_tried": [
+      "xy12-106"
+    ],
+    "card_id": "xy12-106",
+    "image": "https://images.pokemontcg.io/xy12/106_hires.png",
+    "matched_card_id": "xy12-106",
+    "name": "Dragonite-EX"
+  },
+  "xy12-109": {
+    "candidates_tried": [
+      "xy12-109"
+    ],
+    "card_id": "xy12-109",
+    "image": "https://images.pokemontcg.io/xy12/109_hires.png",
+    "matched_card_id": "xy12-109",
+    "name": "\u30ca\u30c3\u30b7\u30fc[Exeggutor]"
+  },
+  "xy12-110": {
+    "candidates_tried": [
+      "xy12-110"
+    ],
+    "card_id": "xy12-110",
+    "image": "https://images.pokemontcg.io/xy12/110_hires.png",
+    "matched_card_id": "xy12-110",
+    "name": "Flying Pikachu"
+  },
+  "xy12-111": {
+    "candidates_tried": [
+      "xy12-111"
+    ],
+    "card_id": "xy12-111",
+    "image": "https://images.pokemontcg.io/xy12/111_hires.png",
+    "matched_card_id": "xy12-111",
+    "name": "Surfing Pikachu"
+  },
+  "xy12-112": {
+    "candidates_tried": [
+      "xy12-112"
+    ],
+    "card_id": "xy12-112",
+    "image": "https://images.pokemontcg.io/xy12/112_hires.png",
+    "matched_card_id": "xy12-112",
+    "name": "Imakuni?'s Doduo"
+  },
+  "xy12-113": {
+    "candidates_tried": [
+      "xy12-113"
+    ],
+    "card_id": "xy12-113",
+    "image": "https://images.pokemontcg.io/xy12/113_hires.png",
+    "matched_card_id": "xy12-113",
+    "name": "Here Comes Team Rocket!"
+  },
+  "xy12-13": {
+    "candidates_tried": [
+      "xy12-13"
+    ],
+    "card_id": "xy12-13",
+    "image": "https://images.pokemontcg.io/xy12/13_hires.png",
+    "matched_card_id": "xy12-13",
+    "name": "M Charizard-EX"
+  },
+  "xy12-15": {
+    "candidates_tried": [
+      "xy12-15"
+    ],
+    "card_id": "xy12-15",
+    "image": "https://images.pokemontcg.io/xy12/15_hires.png",
+    "matched_card_id": "xy12-15",
+    "name": "Ninetales"
+  },
+  "xy12-21": {
+    "candidates_tried": [
+      "xy12-21"
+    ],
+    "card_id": "xy12-21",
+    "image": "https://images.pokemontcg.io/xy12/21_hires.png",
+    "matched_card_id": "xy12-21",
+    "name": "Blastoise-EX"
+  },
+  "xy12-22": {
+    "candidates_tried": [
+      "xy12-22"
+    ],
+    "card_id": "xy12-22",
+    "image": "https://images.pokemontcg.io/xy12/22_hires.png",
+    "matched_card_id": "xy12-22",
+    "name": "M Blastoise-EX"
+  },
+  "xy12-25": {
+    "candidates_tried": [
+      "xy12-25"
+    ],
+    "card_id": "xy12-25",
+    "image": "https://images.pokemontcg.io/xy12/25_hires.png",
+    "matched_card_id": "xy12-25",
+    "name": "Poliwrath"
+  },
+  "xy12-35": {
+    "candidates_tried": [
+      "xy12-35"
+    ],
+    "card_id": "xy12-35",
+    "image": "https://images.pokemontcg.io/xy12/35_hires.png",
+    "matched_card_id": "xy12-35",
+    "name": "Pikachu"
+  },
+  "xy12-36": {
+    "candidates_tried": [
+      "xy12-36"
+    ],
+    "card_id": "xy12-36",
+    "image": "https://images.pokemontcg.io/xy12/36_hires.png",
+    "matched_card_id": "xy12-36",
+    "name": "Raichu"
+  },
+  "xy12-38": {
+    "candidates_tried": [
+      "xy12-38"
+    ],
+    "card_id": "xy12-38",
+    "image": "https://images.pokemontcg.io/xy12/38_hires.png",
+    "matched_card_id": "xy12-38",
+    "name": "Magneton"
+  },
+  "xy12-42": {
+    "candidates_tried": [
+      "xy12-42"
+    ],
+    "card_id": "xy12-42",
+    "image": "https://images.pokemontcg.io/xy12/42_hires.png",
+    "matched_card_id": "xy12-42",
+    "name": "Zapdos"
+  },
+  "xy12-45": {
+    "candidates_tried": [
+      "xy12-45"
+    ],
+    "card_id": "xy12-45",
+    "image": "https://images.pokemontcg.io/xy12/45_hires.png",
+    "matched_card_id": "xy12-45",
+    "name": "Nidoking"
+  },
+  "xy12-48": {
+    "candidates_tried": [
+      "xy12-48"
+    ],
+    "card_id": "xy12-48",
+    "image": "https://images.pokemontcg.io/xy12/48_hires.png",
+    "matched_card_id": "xy12-48",
+    "name": "Haunter"
+  },
+  "xy12-51": {
+    "candidates_tried": [
+      "xy12-51"
+    ],
+    "card_id": "xy12-51",
+    "image": "https://images.pokemontcg.io/xy12/51_hires.png",
+    "matched_card_id": "xy12-51",
+    "name": "Mewtwo"
+  },
+  "xy12-63": {
+    "candidates_tried": [
+      "xy12-63"
+    ],
+    "card_id": "xy12-63",
+    "image": "https://images.pokemontcg.io/xy12/63_hires.png",
+    "matched_card_id": "xy12-63",
+    "name": "Clefairy"
+  },
+  "xy12-70": {
+    "candidates_tried": [
+      "xy12-70"
+    ],
+    "card_id": "xy12-70",
+    "image": "https://images.pokemontcg.io/xy12/70_hires.png",
+    "matched_card_id": "xy12-70",
+    "name": "Chansey"
+  },
+  "xy12-72": {
+    "candidates_tried": [
+      "xy12-72"
+    ],
+    "card_id": "xy12-72",
+    "image": "https://images.pokemontcg.io/xy12/72_hires.png",
+    "matched_card_id": "xy12-72",
+    "name": "Dragonite-EX"
+  },
+  "xy12-75": {
+    "candidates_tried": [
+      "xy12-75"
+    ],
+    "card_id": "xy12-75",
+    "image": "https://images.pokemontcg.io/xy12/75_hires.png",
+    "matched_card_id": "xy12-75",
+    "name": "Charizard Spirit Link"
+  },
+  "xy12-89": {
+    "candidates_tried": [
+      "xy12-89"
+    ],
+    "card_id": "xy12-89",
+    "image": "https://images.pokemontcg.io/xy12/89_hires.png",
+    "matched_card_id": "xy12-89",
+    "name": "Venusaur Spirit Link"
+  },
+  "xy12-9": {
+    "candidates_tried": [
+      "xy12-9"
+    ],
+    "card_id": "xy12-9",
+    "image": "https://images.pokemontcg.io/xy12/9_hires.png",
+    "matched_card_id": "xy12-9",
+    "name": "Charmander"
+  },
+  "xy3-108": {
+    "candidates_tried": [
+      "xy3-108"
+    ],
+    "card_id": "xy3-108",
+    "image": "https://images.pokemontcg.io/xy3/108_hires.png",
+    "matched_card_id": "xy3-108",
+    "name": "Dragonite-EX"
+  },
+  "xy4-35": {
+    "candidates_tried": [
+      "xy4-35"
+    ],
+    "card_id": "xy4-35",
+    "image": "https://images.pokemontcg.io/xy4/35_hires.png",
+    "matched_card_id": "xy4-35",
+    "name": "M Gengar-EX"
+  },
+  "xy7-20": {
+    "candidates_tried": [
+      "xy7-20"
+    ],
+    "card_id": "xy7-20",
+    "image": "https://images.pokemontcg.io/xy7/20_hires.png",
+    "matched_card_id": "xy7-20",
+    "name": "Gyarados"
+  },
+  "xy9-27": {
+    "candidates_tried": [
+      "xy9-27"
+    ],
+    "card_id": "xy9-27",
+    "image": "https://images.pokemontcg.io/xy9/27_hires.png",
+    "matched_card_id": "xy9-27",
+    "name": "M Gyarados-EX"
+  },
+  "xy9-31": {
+    "candidates_tried": [
+      "xy9-31"
+    ],
+    "card_id": "xy9-31",
+    "image": "https://images.pokemontcg.io/xy9/31_hires.png",
+    "matched_card_id": "xy9-31",
+    "name": "Palkia-EX"
+  },
+  "xy9-51": {
+    "candidates_tried": [
+      "xy9-51"
+    ],
+    "card_id": "xy9-51",
+    "image": "https://images.pokemontcg.io/xy9/51_hires.png",
+    "matched_card_id": "xy9-51",
+    "name": "Hypno"
+  },
+  "xy9-81": {
+    "candidates_tried": [
+      "xy9-81"
+    ],
+    "card_id": "xy9-81",
+    "image": "https://images.pokemontcg.io/xy9/81_hires.png",
+    "matched_card_id": "xy9-81",
+    "name": "Clefairy"
+  },
+  "xyp-XY110": {
+    "candidates_tried": [
+      "xyp-XY110"
+    ],
+    "card_id": "xyp-XY110",
+    "image": "https://images.pokemontcg.io/xyp/XY110_hires.png",
+    "matched_card_id": "xyp-XY110",
+    "name": "Mew"
+  },
+  "xyp-XY162": {
+    "candidates_tried": [
+      "xyp-XY162"
+    ],
+    "card_id": "xyp-XY162",
+    "image": "https://images.pokemontcg.io/xyp/XY162_hires.png",
+    "matched_card_id": "xyp-XY162",
+    "name": "Greninja"
+  },
+  "xyp-XY166": {
+    "candidates_tried": [
+      "xyp-XY166"
+    ],
+    "card_id": "xyp-XY166",
+    "image": "https://images.pokemontcg.io/xyp/XY166_hires.png",
+    "matched_card_id": "xyp-XY166",
+    "name": "M Gengar-EX"
+  }
+}
