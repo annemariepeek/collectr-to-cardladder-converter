@@ -141,7 +141,7 @@ export POKEMONTCG_API_KEY="your_api_key_here"
 5. Run the script.
 
 ```bash
-python main.py
+python main.py '{desired psa grade of card}'
 ```
 
 6. Review the generated files.

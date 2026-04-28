@@ -1,4 +1,5 @@
 import os
+import sys
 
 import pandas as pd
 from pokemontcgsdk import RestClient
@@ -38,6 +39,8 @@ manual_card_id_overrides = {
 
 
 def main():
+    psa_grade = sys.argv[1] if len(sys.argv) > 1 else "9"
+    quality_value = f"PSA {psa_grade}"
     df = pd.read_csv(INPUT_FILE)
 
     required_columns = [
@@ -300,9 +303,10 @@ def main():
     output["Number"] = df["Card Number"].apply(normalize_number)
     output["Category"] = df["Category"]
     output["Condition"] = df.apply(
-        lambda row: normalize_condition(row["Grade"], row["Card Condition"]),
-        axis=1,
-    )
+    lambda row: normalize_condition(row["Grade"], row["Card Condition"]),
+    axis=1,
+)
+    output["Quality"] = quality_value
     output["Slab Serial #"] = ""
     output["Investment"] = df["Average Cost Paid"]
     output["Estimated Value"] = df[market_price_col]
@@ -321,7 +325,7 @@ def main():
     output["Used Fallback Year"] = used_fallback_years
     output["Used Special Card ID"] = used_special_card_ids
 
-    output.to_csv(OUTPUT_FILE, index=False)
+    output.to_csv(f"{OUTPUT_FILE.rstrip('.csv')}_psa_{psa_grade}.csv", index=False)
 
     missing_year_mask = output["Year"].astype(str).str.strip() == ""
     missing_image_mask = output["Image"].astype(str).str.strip() == ""

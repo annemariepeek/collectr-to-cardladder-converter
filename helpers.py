@@ -327,7 +327,7 @@ def build_candidate_card_ids(row, resolved_set_id: str) -> tuple[list[str], bool
     used_special_card_id = False
 
     override_key = manual_key(row["Set"], row["Card Number"], row["Product Name"])
-    override_value = manual_card_id_overrides.get(override_key)
+    override_value = MANUAL_CARD_OVERRIDES.get(override_key)
 
     if override_value:
         if isinstance(override_value, str):
